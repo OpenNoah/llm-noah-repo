@@ -1,0 +1,24 @@
+# clone (in repos/)	remote	source (under the home directory)	branch	role
+qemu	qemu-virt	qemu-virt/qemu	qt-display	main
+qemu	qemu-virt-nx	qemu-virt-nx/qemu	noah-virt-nx	merge
+qemu	qemu-hw	qemu/OpenNoah-qemu	nx-v11.0.0	merge
+qemu	qemu-user	qemu-user/qemu	user-mode	merge
+qemu	noah-qws	noah-qws/qemu	noah-qws	merge
+opie	noah-re	noah-re/opie-vendor	noah-libs-work	main
+opie	noah-qws	noah-qws/opie-vendor	noah-qws	merge
+opie	noah-qws	noah-qws/opie-vendor	windows	separate
+opie	qemu-user	qemu-user/opie	llm	separate
+qt-2.3.10	noah-re	noah-re/qt-2.3.10	llm	main
+qt-2.3.10	noah-qws	noah-qws/qt-2.3.10	noah-qws	merge
+qt-2.3.10	noah-qws	noah-qws/qt-2.3.10	windows	separate
+linux	qemu-virt	qemu-virt/linux	llm	main
+noah-virt-kernel	qemu-virt	qemu-virt/kernel	main	main
+noah-virt-scripts	qemu-virt	qemu-virt/scripts	main	main
+NoahSplit	qemu-virt	qemu-virt/NoahSplit	main	main
+bootrom	qemu	qemu/bootrom	main	main
+qemu-virt-nx	qemu-virt-nx	qemu-virt-nx	main	main
+np1501-re	noah-re	noah-re/np1501	main	main
+tc412	noah-re	noah-re/build/tc412	main	main
+noah-qws	noah-qws	noah-qws	main	main
+noah-port	noah-port	noah-port	main	main
+toolchain	mipsel-gcc	mipsel-gcc/toolchain	master	main

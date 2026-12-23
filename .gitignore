@@ -2,3 +2,6 @@
 /requests/nas-results/files/
 
 /tmp/
+
+# The clones (scripts/pull-repos.sh)
+/repos/
