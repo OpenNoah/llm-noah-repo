@@ -1,10 +1,4 @@
 # path (under the home directory)	local branch	published at	remote branch
-qemu/OpenNoah-qemu	nx-v11.0.0	https://github.com/OpenNoah/llm-qemu.git	nx-v11.0.0
-qemu/OpenNoah-qemu	qt-display-v11.0.0	https://github.com/OpenNoah/llm-qemu.git	qt-display-v11.0.0
-qemu/bootrom	main	https://github.com/OpenNoah/llm-bootrom.git	main
-qemu/NoahSplit	main	https://github.com/OpenNoah/NoahSplit.git	main
-qemu/OpenNoah.github.io	main	https://github.com/OpenNoah/OpenNoah.github.io.git	main
-qemu/OpenNoah.github.io.wiki	master	https://github.com/OpenNoah/OpenNoah.github.io.wiki.git	master
 qemu-user/qemu	user-mode	https://github.com/OpenNoah/llm-qemu.git	user-mode
 qemu-user/opie	llm	https://github.com/OpenNoah/llm-opie.git	llm
 qemu-user/mipseltools-gcc412-lnx26	master	https://github.com/OpenNoah/mipseltools-gcc412-lnx26.git	master

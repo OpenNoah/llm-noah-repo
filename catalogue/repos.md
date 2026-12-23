@@ -9,14 +9,14 @@ These are where work happens. Everything else is a clone of one of them or a ref
 
 | Checkout | Branch | What it is | Published at |
 |---|---|---|---|
-| `qemu/OpenNoah-qemu` | `nx-v11.0.0`, `qt-display-v11.0.0` | QEMU 11.0 with JZ47xx hardware and `noah_np*` machines; Qt display, Switch build | `llm-qemu` |
+| `noah-repo/repos/qemu` | `noah-11.0.0` | QEMU 11.0 with JZ47xx hardware and `noah_np*` machines; Qt display, first Switch build. The checkout in `qemu` was deleted, nobody works on it now | `llm-qemu`, `nx-v11.0.0` |
 | `qemu-user/qemu` | `user-mode` | QEMU 11.0 user mode for vendor programs: path redirection, Qt/Embedded server, sound | `llm-qemu` |
 | `qemu-virt/qemu` | `qt-display` (contains `noah-virt-11.1.4`) | QEMU 11.1.4 with the `noah-virt` machine and Qt display | `llm-qemu` |
 | `qemu-virt/linux` | `llm` | Linux 7.3 with the noah-virt configuration and vendor compatibility | `llm-linux-virt` |
 | `qemu-virt/kernel` | `main` | initramfs, init and smoke tests for that kernel | `llm-kernel-virt` |
 | `qemu-virt/scripts` | `main` | build, run and test scripts for noah-virt, Linux and Windows | **nowhere** |
 | `noah-repo/repos/NoahSplit` | `main` | firmware package tools, rewritten in Zig: `mkpkg`, `nimg`, `ubifs`. Worked on here; preferred over the C++ original | `llm-NoahSplit` |
-| `qemu/bootrom` | `main` | boot ROM for the emulated JZ47xx, in Zig | `llm-bootrom` |
+| `noah-repo/repos/bootrom` | `main` | boot ROM for the emulated JZ47xx, in Zig | `llm-bootrom` |
 | `qemu-virt-nx` | `main` | noah-virt on the Switch | **nowhere** |
 | `noah-re/np1501` | `main` | reverse engineering notes, scripts, tests, decompiler output | **nowhere** |
 | `noah-re/opie-vendor` | `noah-libs-work` | reconstructed Opie, Noah libraries and apps; a worktree of `noah-re/opie` | `llm-opie` |
@@ -50,9 +50,9 @@ Unmodified apart from local build changes. All can be cloned again.
 
 | Repository | Checkouts |
 |---|---|
-| `OpenNoah.github.io` (website, data sheets) | `qemu`, `qemu-user`, `noah-re` |
-| `OpenNoah.github.io.wiki` | `qemu`, `qemu-user`, `qemu-virt`, `noah-re` |
-| `NoahSplit` (the C++ original) | `qemu`, `qemu-user` |
+| `OpenNoah.github.io` (website, data sheets) | `qemu-user`, `noah-re` |
+| `OpenNoah.github.io.wiki` | `qemu-user`, `qemu-virt`, `noah-re` |
+| `NoahSplit` (the C++ original) | `qemu-user` |
 | `mipseltools-gcc412-lnx26` (vendor toolchain) | `qemu-user`, `noah-re` |
 | `llm-opie`, branch `llm` (Opie with the 2019 build patches) | `qemu-user/opie` |
 | `opieproject/opie` | `noah-re/opie` |
@@ -82,7 +82,7 @@ or `git status` misleads:
 
 ## Files outside any repository
 
-- `qemu`: `README.md`, `doc/`, `vnc-control/`, `rdp/`, and the scripts in `np1501/` and
+- `qemu` (deprecated): `README.md`, `doc/`, `switch-notes/` (debugging log and scripts of the first Switch build), `vnc-control/`, `rdp/`, and the scripts in `np1501/` and
   `np1501-qt-scale-jump/`
 - `qemu-user`: `doc/`, `scripts/`, and `vle/` (Qt 6 rewrite of VLE, with sources and analysis)
 - `qemu-virt`: `PLAN.md`, and the `NOTES.md` and `RESEARCH.md` files in the `np*` directories

@@ -58,7 +58,7 @@ NP2300+, NP7000(+) and NP8000 are left out: they do not run Linux, see [nas.md](
 | `noah-re/np1501/ghidra-work` | Ghidra project |
 | `noah-port/assets` | vendor pictures and sounds, and the fonts converted to `.otb` and `.ttf` |
 | `noah-qws/run/tts` | speech model (Kokoro) and engine, downloaded by `scripts/fetch-tts.sh` |
-| `qemu/OpenNoah.github.io/datasheet` | data sheets of the chips |
+| `noah-repo/repos/OpenNoah.github.io/datasheet` | data sheets of the chips |
 
 ## Large and probably disposable
 
