@@ -11,7 +11,7 @@
 
 `<model>-fullrootfs.tar.xz` is the complete tree with the other partitions at their mount points; the other
 archives are one partition each. Files named with a version come from `scripts/build-rootfs.sh`, those without
-came from `qemu-virt`, which has deleted its own since. **These are the only local copies**, and projects use them under
+came from `qemu-virt`, which has deleted its own since. **For most these are the only local copies** (`noah-re` also has the np1501 ones), and projects use them under
 these names: do not delete or rename them without asking. `qemu-virt/np1380/archives` and `np1501/archives` have
 symlinks to the `fullrootfs` archives here, the defaults of `mkroot.sh` and `add-vlo.sh` in `noah-qws`.
 
