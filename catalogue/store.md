@@ -23,8 +23,8 @@ NP1501 1.4.0 and NP1380 1.7.1 have the program `longman`, but not its data. Comp
 | `assets/data/np1100-3.3.73/longman.bin` | 63854 | no: the header fits, the entries and the sort table do not. Another edition, for older programs |
 
 NP1500 1.4.0 lacks it too. Neither file has been tried with the program yet. 
-Older packages also have it, with the same size as the NP2150 one: NP1380 1.5.7 and NP1500 1.2.4. NP1501 1.3.4
-lacks it. (Checksums are being compared.)
+The NP2150 file is also in the older packages NP1380 1.5.7 and NP1500 1.2.4 (same SHA-256), so it is the data these
+programs were made for. NP1501 1.3.4 no longer has it.
 
 ## Lab courseware
 
