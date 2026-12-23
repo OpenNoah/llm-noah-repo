@@ -4,13 +4,12 @@ Catalogue of the local repositories and assets of the Noah projects: emulating, 
 engineering and porting the software of the Noah (诺亚舟) learning devices (NP1380, NP1500/NP1501,
 NP2150, NP6800, ...; Ingenic JZ47xx, Linux 2.6.24.3, Qt/Embedded 2.3.10 with Opie).
 
-This repository only describes the other workspaces. It holds no copies of their code or of
-vendor files. All paths are relative to the home directory.
+This repository describes the other workspaces. Clones of their code (`repos/`) and vendor files
+(`assets/`) are kept beside it, but are not in git. All paths are relative to the home directory.
 
 - [catalogue/repos.md](catalogue/repos.md): every git checkout, what it is for, where it is published
-- [catalogue/clones.tsv](catalogue/clones.tsv): the unified clones in `repos/` (not in git) and the branches they come from; `scripts/pull-repos.sh` updates them.
-  In `opie` and `qt-2.3.10`, `main` is only the vendor code as reconstructed by `noah-re`; what other
-  projects improve in it is on a branch per project on top. `qemu` has a branch per QEMU version
+- [catalogue/unified.md](catalogue/unified.md): one clone of each repository in `repos/`, and how the projects' branches fit together
+- [catalogue/store.md](catalogue/store.md): firmware, root file system archives and disk images kept in `assets/`
 - [catalogue/assets.md](catalogue/assets.md): firmware, disk images, archives, toolchains
 - [catalogue/nas.md](catalogue/nas.md): what the archive on the NAS has for the projects
 - [catalogue/todo.md](catalogue/todo.md): what is not backed up, duplicated or in need of a decision
@@ -51,6 +50,9 @@ Moving or renaming a workspace breaks more than these: the overlays in `qemu-vir
 scripts/repo-status.sh             # compare all checkouts with GitHub (--offline: do not ask it)
 scripts/check-assets.sh            # are the catalogued assets there, with the right size?
 scripts/check-assets.sh --hash     # also compare SHA-256; reads everything
+scripts/pull-repos.sh              # update the clones, show what is not merged
+scripts/fetch-firmware.sh          # download missing firmware from the NAS (needs local.env)
+scripts/build-rootfs.sh            # upgrade.bin to root file system archive and disk image
 ```
 
-Both only read. The lists behind them are `catalogue/repos.tsv` and `catalogue/assets.tsv`.
+They never write to the other workspaces. The lists behind them are the `.tsv` files in `catalogue/`.
