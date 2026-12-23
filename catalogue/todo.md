@@ -49,4 +49,6 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 ## Ideas from the NAS
 
 - Give `noah-qws` the optics courseware from the np1380 user disk.
-- Boot the new images, NP6800+ 1.0.9 first, see [store.md](store.md).
+- Boot the other new images, see [store.md](store.md).
+- `qemu-virt/np6800p/np6800p-rootfs.img` and `.qcow2` (NP6800 1.0.13) can go once `qemu-virt-nx` uses 1.0.9 and the
+  user no longer needs the saved VM on them; the user decides.
