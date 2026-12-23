@@ -21,7 +21,7 @@ Compared by version with the NAS listing.
 
 | Files | From | Notes |
 |---|---|---|
-| `动漫词典.bin` (89406952 bytes) | NP1500 | data that NP1380 1.7.1 and NP1500 1.4.0 lack; in the usual `dict` container. Not tried with `cartondic` yet |
+| `动漫词典.bin` (89406952 bytes) | NP1500 | data that NP1380 1.7.1 and NP1500 1.4.0 lack; in the usual `dict` container. `noah-re` read all 3479 words with the vendor's library and its own, same results; the program itself is still to be tried |
 | `动漫词典.rar` | NP1500, NP1100 | an `.ndf` of 2007, presumably for older programs |
 | `np1500/*.ltb`, `.dtb`, `.htb`, `.wtb` | NP1500 | lab courseware: 8 mechanics, 8 electricity, 9 chemistry, 5 初中物理 |
 | `np1500/图解词典.tjd` | NP1500 | |
