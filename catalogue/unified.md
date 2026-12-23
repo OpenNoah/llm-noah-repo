@@ -19,7 +19,8 @@ Not merged on purpose, kept as remote branches: `qemu-user/llm` in `opie` (one c
 others start from 2005) and the `windows` branches of `noah-qws` (they look superseded; not yet confirmed).
 
 `noah-port` is a rewrite for Qt 6 without shared history, so it is a clone of its own. It is deprecated
-in favour of `noah-qws`.
+in favour of `noah-qws`. Its last sources for VLE (commit `fe8bbfd`, 38 files) are a record only: not in the
+build, and none of the `.cpp` files compiles with Qt 6.
 
 ## State on 2026-12-23
 
@@ -28,4 +29,3 @@ in favour of `noah-qws`.
 | `opie`, `qt-2.3.10`: `noah-qws` | on top of the current `main` |
 | `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged by that session (its branch `noah-main`), its report and the pull are pending |
 | `qemu` `noah-11.0.0`: `noah-qws` | merged by that session (its branch `noah-main`), being built, the pull is pending |
-| `noah-port`: uncommitted VLE sources | that session was asked to commit them |

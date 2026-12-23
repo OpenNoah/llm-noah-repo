@@ -23,7 +23,7 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 | Checkout | Commits | To |
 |---|---|---|
 | `noah-re/opie-vendor` | 188 | `llm-opie`, `noah-libs-work` |
-| `noah-port` | 20 | `llm-noah-port` |
+| `noah-port` | 22 | `llm-noah-port` |
 | `qemu-virt/qemu` | 13 | `llm-qemu`, `qt-display` |
 | `noah-re/qt-2.3.10` | 6 | `llm-qt-2.3.10-re` |
 | `qemu-virt/kernel` | 5 | `llm-kernel-virt` |
@@ -31,8 +31,6 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 ## Not committed
 
 - `noah-re/opie-vendor`: 169 changed files and 54 untracked entries; work is going on there. The clones in `repos/` do not have them.
-- `noah-port` (deprecated, so this only matters for keeping a record): 40 untracked entries, 38 of them sources in `apps/vle`. The others are build results:
-  `main.obj` and `deploy-win/`. Its session was asked to commit the sources.
 
 ## Smaller things
 
