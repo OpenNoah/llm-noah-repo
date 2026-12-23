@@ -52,3 +52,11 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 - Boot the other new images, see [store.md](store.md).
 - `qemu-virt/np6800p/np6800p-rootfs.img` and `.qcow2` (NP6800 1.0.13) can go once `qemu-virt-nx` uses 1.0.9 and the
   user no longer needs the saved VM on them; the user decides.
+
+## Do not push `opie` yet
+
+On 2026-12-23 `noah-re` removed the two translation engines of `translate` (a commercial product, 中软译星) from the
+history of `noah-libs-work`, at the user's request. `main` and `noah-qws` in `repos/opie`, and `noah-qws` in
+`noah-qws/opie-vendor`, still have them (from commit `afd2c65e3` on). Nothing with them is on GitHub: `noah-libs-work`
+there is older. `main` is therefore not updated from `noah-re` until the user decides; `noah-qws` changed some of the
+engine files for its native build and would have to take them from outside the repository.
