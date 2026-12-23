@@ -45,7 +45,7 @@ Images without a path are in `assets/images/<model>/`. Each finished build passe
 | NP6800+ | 1.0.9 in `qemu-virt/np6800p` | see `NOTES.md` there | `qemu-virt/np6800p/np6800p-rootfs.img` |
 | NP6800 | 1.0.13 | – | – |
 | NP1300 | 2.3.0 | 2.3.0 | `np1300-2.3.0-rootfs.img`, `-udisk.img` |
-| NP5000 | 1.3.55 | being built, no user disk | being built |
+| NP5000 | 1.3.55 | 1.3.55, no user disk | `np5000-1.3.55-rootfs.img` |
 | NP1100 | 3.3.74, 3.3.73 | 3.3.74, rest from 3.3.73 | `np1100-3.3.74-rootfs.img`, `-udisk.img` |
 | NP1000 | 1.4.85, 1.3.50 | 1.4.85, Settings (empty) from 1.3.50 | `np1000-1.4.85-rootfs.img`, `-udisk.img` |
 | NP1200 | 1.2.43, 1.2.42 | 1.2.43, rest from 1.2.42 | `np1200-1.2.43-rootfs.img`, `-udisk.img` |
