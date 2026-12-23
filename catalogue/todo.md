@@ -27,6 +27,7 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 | `qemu-virt/qemu` | 13 | `llm-qemu`, `qt-display` |
 | `noah-re/qt-2.3.10` | 6 | `llm-qt-2.3.10-re` |
 | `qemu-virt/kernel` | 6 | `llm-kernel-virt` |
+| `qemu-virt/linux` | 1 | `llm-linux-virt`, `llm` |
 | `noah-repo/repos/NoahSplit` | 5 | `llm-NoahSplit`; the only copy of these commits |
 
 ## Not committed
