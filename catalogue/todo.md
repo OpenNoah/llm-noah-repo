@@ -31,7 +31,7 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 ## Not committed
 
 - `noah-re/opie-vendor`: 169 changed files and 54 untracked entries. Work was going on during the survey.
-- `noah-port`: 40 untracked entries, 38 of them sources in `apps/vle`. The others are build results:
+- `noah-port` (deprecated, so this only matters for keeping a record): 40 untracked entries, 38 of them sources in `apps/vle`. The others are build results:
   `main.obj` and `deploy-win/`.
 
 ## Smaller things

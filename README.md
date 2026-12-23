@@ -26,7 +26,7 @@ vendor files. All paths are relative to the home directory.
 | `qemu-virt-nx` | `noah-virt` as a Nintendo Switch application | yes | `qemu-virt-nx/README.md` |
 | `noah-re` | Reconstructs the np1501 vendor sources (Qt, Opie, Noah libraries and apps) until they compile to matching binaries | no, only its parts | `noah-re/np1501/notes/README.md` |
 | `noah-qws` | Runs the reconstructed apps natively on Linux and Windows, on a native Qt/Embedded 2 | yes | `noah-qws/README.md` |
-| `noah-port` | Ports apps to Qt 6: SciCal, rmanager, VLE (in progress) | yes | `noah-port/README.md` |
+| `noah-port` | **Deprecated in favour of `noah-qws`.** Ports of apps to Qt 6: SciCal, rmanager, VLE (unfinished) | yes | `noah-port/README.md` |
 
 ## How they depend on each other
 

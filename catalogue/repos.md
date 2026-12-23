@@ -23,7 +23,7 @@ These are where work happens. Everything else is a clone of one of them or a ref
 | `noah-re/qt-2.3.10` | `llm` | reconstructed vendor Qt/Embedded 2.3.10 | `llm-qt-2.3.10-re` |
 | `noah-re/build/tc412` | `main` | rebuild of the vendor toolchain (GCC 4.1.2, glibc 2.3.6) | **nowhere** |
 | `noah-qws` | `main` (contains `windows`) | native Qt/Embedded 2 desktop, patches for the three clones below | **nowhere** |
-| `noah-port` | `main` | Qt 6 ports | `llm-noah-port` |
+| `noah-port` | `main` | Qt 6 ports; deprecated in favour of `noah-qws`. A repository of its own: a rewrite, not a branch of `opie` | `llm-noah-port` |
 
 `llm-qemu` serves three separate lines of work, one per checkout; its default branch `llm` is the
 same commit as `qt-display`.
