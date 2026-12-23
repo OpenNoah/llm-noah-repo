@@ -12,7 +12,7 @@ qt-2.3.10	noah-qws	noah-qws	noah-qws/qt-2.3.10	noah-qws	layer
 linux	main	qemu-virt	qemu-virt/linux	llm	main
 noah-virt-kernel	main	qemu-virt	qemu-virt/kernel	main	main
 noah-virt-scripts	main	qemu-virt	qemu-virt/scripts	main	main
-NoahSplit	main	qemu-virt	qemu-virt/NoahSplit	main	main
+NoahSplit	main	origin	https://github.com/OpenNoah/llm-NoahSplit.git	main	main
 bootrom	main	qemu	qemu/bootrom	main	main
 qemu-virt-nx	main	qemu-virt-nx	qemu-virt-nx	main	main
 np1501-re	main	noah-re	noah-re/np1501	main	main

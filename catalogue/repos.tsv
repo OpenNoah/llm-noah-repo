@@ -17,7 +17,7 @@ qemu-virt/linux	llm	https://github.com/OpenNoah/llm-linux-virt.git	llm
 qemu-virt/linux	noah-virt-7.3	https://github.com/OpenNoah/llm-linux-virt.git	noah-virt-7.3
 qemu-virt/kernel	main	https://github.com/OpenNoah/llm-kernel-virt.git	main
 qemu-virt/scripts	main	-	-
-qemu-virt/NoahSplit	main	https://github.com/OpenNoah/llm-NoahSplit.git	main
+noah-repo/repos/NoahSplit	main	https://github.com/OpenNoah/llm-NoahSplit.git	main
 qemu-virt/NoahGet	master	https://github.com/OpenNoah/NoahGet.git	master
 qemu-virt/bootrom	main	https://github.com/OpenNoah/bootrom.git	main
 qemu-virt/linux-2.6	2.6.24.3	https://github.com/OpenNoah/linux.git	2.6.24.3

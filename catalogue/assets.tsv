@@ -38,7 +38,6 @@ da1354129dc54ed8c885c9e5867c84926c9527e85ff39910c717cf524017d89d	172456008	rootf
 0ad25dbc3c2729bc2aca0004a1275dba9d59f0e2f7db15f55974b9fa330cf58c	519837484	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-p6-Data.tar.xz
 cfad61a4175b616d29c56f6ec544443632c831dd67fc42b84aa8cc39420e7c27	1260824068	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-p7-udisk.tar.xz
 bd7d6951b278e60f689563179d6a18c99d247078ec3ec985e811ec1472e2f7a7	1975959716	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-fullrootfs.tar.xz
-81c12b6245ade47192e7865a2c83f2e88ec72827ec3c73d3ce3f71e32e1d23f1	1977730712	rootfs-archive	qemu-virt/np6800p/np6800p-extract.tar.xz
 59fc4d541b64685aa6fa3dfd0964d10ff8650f11935b17850e3bef7ec340d3da	588745182	vendor-archive	noah-re/np1501/vendor-arch/NP1300-sys-for-xLab.7z
 82f6ecdcb1be83d8fab685cdaf67b208332f74762d21f8af49ceba9059e6ced0	230467422	vendor-archive	noah-re/np1501/vendor-arch/xLab-np-v0-0-5.tar.bz2
 a1ecb2ecf20feee061cca9162e29e9f904a7c146266968cae6eb0077af46b301	69491571	toolchain	noah-re/build/tc412/ingenic/jz-crosstools-src.tar.bz2

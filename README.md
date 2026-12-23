@@ -22,7 +22,7 @@ This repository describes the other workspaces. Clones of their code (`repos/`) 
 |---|---|---|---|
 | `qemu` | Emulates the real hardware: QEMU 11.0 fork with `noah_np*` machines, booting vendor NAND/SD images. Also the first Switch build | no | `qemu/README.md` |
 | `qemu-user` | Runs single vendor programs with `qemu-mipsel` on the host, no device emulated. Also an early Qt 6 rewrite of VLE | no | `qemu-user/doc/` |
-| `qemu-virt` | The vendor desktop on a `noah-virt` machine: QEMU 11.1.4 and Linux 7.3. Also the firmware extraction and root file system images | no, only its parts | `qemu-virt/PLAN.md` |
+| `qemu-virt` | The vendor desktop on a `noah-virt` machine: QEMU 11.1.4 and Linux 7.3. Also root file system images | no, only its parts | `qemu-virt/PLAN.md` |
 | `qemu-virt-nx` | `noah-virt` as a Nintendo Switch application | yes | `qemu-virt-nx/README.md` |
 | `noah-re` | Reconstructs the np1501 vendor sources (Qt, Opie, Noah libraries and apps) until they compile to matching binaries | no, only its parts | `noah-re/np1501/notes/README.md` |
 | `noah-qws` | Runs the reconstructed apps natively on Linux and Windows, on a native Qt/Embedded 2 | yes | `noah-qws/README.md` |

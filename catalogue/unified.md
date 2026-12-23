@@ -4,6 +4,9 @@
 [clones.tsv](clones.tsv); `scripts/pull-repos.sh` updates the clones and shows what is not merged yet.
 The clones are not in git, and other sessions only fetch from them.
 
+`NoahSplit` is the exception: `repos/NoahSplit` is the only checkout of the Zig version, so changes are made and
+committed there. Its remote is GitHub (`llm-NoahSplit`).
+
 ## Repositories that several projects change
 
 | Clone | Branch | Contents |

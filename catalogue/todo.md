@@ -22,15 +22,16 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 
 | Checkout | Commits | To |
 |---|---|---|
-| `noah-re/opie-vendor` | 188 | `llm-opie`, `noah-libs-work` |
+| `noah-re/opie-vendor` | 195 | `llm-opie`, `noah-libs-work` |
 | `noah-port` | 22 | `llm-noah-port` |
 | `qemu-virt/qemu` | 13 | `llm-qemu`, `qt-display` |
 | `noah-re/qt-2.3.10` | 6 | `llm-qt-2.3.10-re` |
-| `qemu-virt/kernel` | 5 | `llm-kernel-virt` |
+| `qemu-virt/kernel` | 6 | `llm-kernel-virt` |
+| `noah-repo/repos/NoahSplit` | 5 | `llm-NoahSplit`; the only copy of these commits |
 
 ## Not committed
 
-- `noah-re/opie-vendor`: 169 changed files and 54 untracked entries; work is going on there. The clones in `repos/` do not have them.
+- `noah-re/opie-vendor`: 119 changed files and 74 untracked entries; work is going on there. The clones in `repos/` do not have them.
 
 ## Smaller things
 

@@ -76,8 +76,8 @@ of NP1100 and the NP1200 volumes are blocks in mixed order, `nand-blocks.py` sor
 volume has a flipped bit in its block number, so that package was read from a real device's NAND; all its file
 systems pass `e2fsck`. NP6800 is still to do.
 
-NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 2026-12-23, also in
-`qemu-virt`; `split-package.py` takes both as well:
+NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 2026-12-23 in
+`repos/NoahSplit`; `split-package.py` takes both as well:
 
 - NP1200 1.2.42: NP1200's checksums of `yaffs` segments do not cover the OOB areas, those of NP1000 and NP1100 do.
   No header field tells them apart, and NP1200 even has the tag `np1100`. The rule is compiled into the updater
@@ -85,4 +85,4 @@ NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 20
 - NP5000 1.3.55: its UBIFS blocks are 504 KiB, not the default 252 KiB. `mkpkg` now reads the size from the
   UBIFS superblock (the user disk takes that of the volumes before it), so new models need no entry in its table.
 
-Extract and create give identical packages for all 14 in the store and in `qemu-virt`, NP1000 to NP6800+.
+Extract and create give identical packages for all 14 in the store, NP1000 to NP6800+.

@@ -15,7 +15,7 @@ These are where work happens. Everything else is a clone of one of them or a ref
 | `qemu-virt/linux` | `llm` | Linux 7.3 with the noah-virt configuration and vendor compatibility | `llm-linux-virt` |
 | `qemu-virt/kernel` | `main` | initramfs, init and smoke tests for that kernel | `llm-kernel-virt` |
 | `qemu-virt/scripts` | `main` | build, run and test scripts for noah-virt, Linux and Windows | **nowhere** |
-| `qemu-virt/NoahSplit` | `main` | firmware package tools, rewritten in Zig: `mkpkg`, `nimg`, `ubifs` | `llm-NoahSplit` |
+| `noah-repo/repos/NoahSplit` | `main` | firmware package tools, rewritten in Zig: `mkpkg`, `nimg`, `ubifs`. Worked on here; preferred over the C++ original | `llm-NoahSplit` |
 | `qemu/bootrom` | `main` | boot ROM for the emulated JZ47xx, in Zig | `llm-bootrom` |
 | `qemu-virt-nx` | `main` | noah-virt on the Switch | **nowhere** |
 | `noah-re/np1501` | `main` | reverse engineering notes, scripts, tests, decompiler output | **nowhere** |
@@ -79,7 +79,6 @@ or `git status` misleads:
 |---|---|---|
 | `noah-re/opie`, `noah-re/opie-vendor` | `opieproject/opie` (upstream) | `llm-opie` |
 | `noah-re/qt-2.3.10` | a personal repository | also `llm-qt-2.3.10-re`; same commit in both |
-| `qemu-virt/NoahSplit` | `NoahSplit` (the C++ original) | `llm-NoahSplit` |
 | `qemu-virt/kernel`, `noah-port` | none | `llm-kernel-virt`, `llm-noah-port` |
 
 ## Files outside any repository
