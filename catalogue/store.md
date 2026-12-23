@@ -36,7 +36,8 @@ programs were made for. NP1501 1.3.4 no longer has it.
 ## State on 2026-12-23
 
 Images without a path are in `assets/images/<model>/`. Each finished build passed `e2fsck` and has its
-`-build.log` there. None of the new images has been booted yet.
+`-build.log` there. NP1380 1.7.1 has been
+booted to the desktop by `qemu-virt`; the other new images have not been booted yet.
 
 | Model | Firmware | Archives | Raw image |
 |---|---|---|---|
