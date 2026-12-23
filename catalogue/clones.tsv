@@ -5,11 +5,11 @@ qemu	noah-11.0.0	qemu-hw	qemu/OpenNoah-qemu	nx-v11.0.0	main
 qemu	noah-11.0.0	qemu-user	qemu-user/qemu	user-mode	merge
 qemu	noah-11.0.0	noah-qws	noah-qws/qemu	noah-qws	merge
 opie	main	noah-re	noah-re/opie-vendor	noah-libs-work	main
-opie	main	noah-qws	noah-qws/opie-vendor	noah-qws	merge
+opie	noah-qws	noah-qws	noah-qws/opie-vendor	noah-qws	layer
 opie	main	noah-qws	noah-qws/opie-vendor	windows	separate
 opie	main	qemu-user	qemu-user/opie	llm	separate
 qt-2.3.10	main	noah-re	noah-re/qt-2.3.10	llm	main
-qt-2.3.10	main	noah-qws	noah-qws/qt-2.3.10	noah-qws	merge
+qt-2.3.10	noah-qws	noah-qws	noah-qws/qt-2.3.10	noah-qws	layer
 qt-2.3.10	main	noah-qws	noah-qws/qt-2.3.10	windows	separate
 linux	main	qemu-virt	qemu-virt/linux	llm	main
 noah-virt-kernel	main	qemu-virt	qemu-virt/kernel	main	main

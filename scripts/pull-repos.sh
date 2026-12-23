@@ -6,6 +6,8 @@
 # QEMU version. Roles:
 #        main      "into" starts from it and is fast-forwarded to it when possible
 #        merge     to be merged into "into" by the workspace's own session
+#        layer     a project's own changes on top of main, which stays pure: "into" is
+#                  a copy of the source branch, also after the project rebased it
 #        separate  kept as a remote branch only
 #
 # Usage: scripts/pull-repos.sh [clone...]
@@ -38,6 +40,18 @@ while IFS=$'\t' read -r name into remote src branch role; do
              git -C "$d" merge-base --is-ancestor "$into" "$ref"; then
             git -C "$d" branch -q -f --no-track "$into" "$ref" || rc=1
         fi
+    fi
+    if [ "$role" = layer ]; then
+        if [ "$(git -C "$d" symbolic-ref --short HEAD)" = "$into" ]; then
+            echo "$name: $into is checked out, not updated"; rc=1
+        else
+            git -C "$d" branch -q -f --no-track "$into" "$ref" || rc=1
+        fi
+        state="$(git -C "$d" rev-list --count "main..$ref") commits on top of main"
+        behind=$(git -C "$d" rev-list --count "$ref..main")
+        [ "$behind" -eq 0 ] || state="$state, main is $behind ahead"
+        printf '%-18s %-26s %s\n' "$name" "$remote/$branch" "$state"
+        continue
     fi
     n=$(git -C "$d" rev-list --count "$into..$ref")
     if [ "$role" = separate ]; then state="separate, $n commits of its own"

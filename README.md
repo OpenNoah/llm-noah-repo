@@ -8,7 +8,9 @@ This repository only describes the other workspaces. It holds no copies of their
 vendor files. All paths are relative to the home directory.
 
 - [catalogue/repos.md](catalogue/repos.md): every git checkout, what it is for, where it is published
-- [catalogue/clones.tsv](catalogue/clones.tsv): the unified clones in `repos/` (not in git) and the branches they come from; `scripts/pull-repos.sh` updates them
+- [catalogue/clones.tsv](catalogue/clones.tsv): the unified clones in `repos/` (not in git) and the branches they come from; `scripts/pull-repos.sh` updates them.
+  In `opie` and `qt-2.3.10`, `main` is only the vendor code as reconstructed by `noah-re`; what other
+  projects improve in it is on a branch per project on top. `qemu` has a branch per QEMU version
 - [catalogue/assets.md](catalogue/assets.md): firmware, disk images, archives, toolchains
 - [catalogue/nas.md](catalogue/nas.md): what the archive on the NAS has for the projects
 - [catalogue/todo.md](catalogue/todo.md): what is not backed up, duplicated or in need of a decision
