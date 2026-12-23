@@ -82,6 +82,7 @@ NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 20
 - NP1200 1.2.42: NP1200's checksums of `yaffs` segments do not cover the OOB areas, those of NP1000 and NP1100 do.
   No header field tells them apart, and NP1200 even has the tag `np1100`. The rule is compiled into the updater
   that each package brings along (segment 3, `/usr/local/bin/upgrade`).
-- NP5000 1.3.55: its UBIFS blocks are 504 KiB, not the default 252 KiB.
+- NP5000 1.3.55: its UBIFS blocks are 504 KiB, not the default 252 KiB. `mkpkg` now reads the size from the
+  UBIFS superblock (the user disk takes that of the volumes before it), so new models need no entry in its table.
 
 Extract and create give identical packages for all 14 in the store and in `qemu-virt`, NP1000 to NP6800+.
