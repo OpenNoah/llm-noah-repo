@@ -9,6 +9,7 @@ This session keeps the repositories and assets of the Noah projects.
   needs one, give its date.
 - The other workspaces belong to their own sessions: read them, ask the session for changes.
 - Vendor files, the clones and the address of the NAS stay out of git (`assets/`, `repos/`, `local.env`).
+- Windows builds are not handled on this machine: do not ask the sessions to test them.
 - Models that do not run Linux are out of scope, and so is NP2300 (ARM) for now: see [catalogue/nas.md](catalogue/nas.md).
 - Extract root file systems with sudo (the user allows it for this), so that device nodes, owners and
   permissions are kept, and archive them with numeric owners.
