@@ -12,6 +12,7 @@ This repository describes the other workspaces. Clones of their code (`repos/`) 
 - [catalogue/store.md](catalogue/store.md): firmware, root file system archives and disk images kept in `assets/`
 - [catalogue/assets.md](catalogue/assets.md): firmware, disk images, archives, toolchains
 - [catalogue/nas.md](catalogue/nas.md): what the archive on the NAS has for the projects
+- [catalogue/vendor-site.md](catalogue/vendor-site.md): what the vendor still offers for download
 - [catalogue/todo.md](catalogue/todo.md): what is not backed up, duplicated or in need of a decision
 - [requests/nas-requests.md](requests/nas-requests.md): investigations for a host with fast access to the NAS
 

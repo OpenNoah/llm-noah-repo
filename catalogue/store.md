@@ -22,7 +22,9 @@ NP1501 1.4.0 and NP1380 1.7.1 have the program `longman`, but not its data. Comp
 | `assets/data/np2150-1.4.55/longman.bin` | 25506 | **yes, use this one**: index, sort table and all entry lengths. `longman_mp3_index.bin` beside it is identical to the one of np1501 |
 | `assets/data/np1100-3.3.73/longman.bin` | 63854 | no: the header fits, the entries and the sort table do not. Another edition, for older programs |
 
-NP1500 1.4.0 lacks it too. Neither file has been tried with the program yet. Older packages are being searched.
+NP1500 1.4.0 lacks it too. Neither file has been tried with the program yet. 
+Older packages also have it, with the same size as the NP2150 one: NP1380 1.5.7 and NP1500 1.2.4. NP1501 1.3.4
+lacks it. (Checksums are being compared.)
 
 ## Lab courseware
 
@@ -54,7 +56,7 @@ what it lacks comes from the newest earlier package that has it. From the segmen
 | NP1300 | 2.3.0 | nothing, but its user disk is small (48 MB; 1.1.61 has 527 MB) | – |
 | NP1100 | 3.3.74, only the root file system and ProgFS | Settings, Data, UsrFS, user disk | 3.3.73 |
 | NP1000 | 1.4.85 | Settings | 1.3.50 |
-| NP1200 | 1.2.43, the only one | user disk; its `fstab` has no Settings or UsrFS | nowhere |
+| NP1200 | 1.2.43 | user disk; its `fstab` has no Settings or UsrFS | perhaps 1.2.42 from the vendor's site, being downloaded |
 | NP5000 | 1.3.55, the only one | user disk | nowhere |
 
 NP6800 is not in the table: its segments are disk partitions and were not checked.
