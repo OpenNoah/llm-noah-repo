@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Split an upgrade.bin of NP1000 to NP5000 into segmentNN.bin and check it.
-NoahSplit does that too, but stops at two good packages:
+NoahSplit does that too; before the fixes of 2026-12-23 it stopped at two good packages:
 - NP1200 1.2.42: the checksum of its "yaffs" segments covers the page data without
   the OOB areas. Here either one is accepted.
-- NP5000: NoahSplit takes a wrong block size. Here it comes from the UBIFS superblock.
+- NP5000: NoahSplit took a wrong block size. Here it comes from the UBIFS superblock.
 
 Usage: split-package.py upgrade.bin DIRECTORY    (needs NoahSplit's conv)
 """
