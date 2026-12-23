@@ -32,4 +32,4 @@ build, and none of the `.cpp` files compiles with Qt 6.
 |---|---|
 | `opie`, `qt-2.3.10`: `noah-qws` | on top of the current `main`. The Opie branch builds natively on x86-64; its apps were run on the previous base only |
 | `qemu` `noah-11.0.0`: `noah-qws` | pulled (`01830672dd`). `mipsel-linux-user` builds and runs newecdic. `mipsel-softmmu` needs a build option, see [todo.md](todo.md) |
-| `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged by that session (`2ef09c12c9`), a minimal host build passes; not pulled until its other tests are done |
+| `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged by that session on its branch `noah-main` (`2ef09c12c9`, no conflicts) and pulled. Its tests on Linux with GCC: the full, minimal and Switch builds pass; NP1501 boots to the desktop in all three (Switch build in a simulator). Not tested: Windows and Clang builds, a real Switch, the visible Qt window, sound, other models, `make check` |
