@@ -36,8 +36,8 @@ This repository describes the other workspaces. Clones of their code (`repos/`) 
 | `qemu-virt-nx` | QEMU (cloned, own branch), kernel, initramfs, disk images | `qemu-virt` |
 | `noah-re` | np1501 root file system, QEMU and kernel for its test VM | `qemu-virt` |
 | `noah-re` | `qemu-mipsel`, run in place | `qemu-user/qemu/build-mipsel` |
-| `noah-qws` | QEMU at a fixed commit, plus patches | `qemu-user/qemu` |
-| `noah-qws` | Qt and Opie at fixed commits, plus patches; the host `uic` | `noah-re` |
+| `noah-qws` | QEMU, Qt and Opie, from branches | `noah-repo/repos` |
+| `noah-qws` | the host `uic` | `noah-re` |
 | `noah-qws` | np1501 root file system archive | `noah-repo/assets/rootfs/np1501`, by a symlink in `qemu-virt/np1501/archives` |
 | `noah-port` | reconstructed sources, vendor pictures, sounds and fonts | `noah-re`, an np1501 root file system |
 

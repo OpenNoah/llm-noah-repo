@@ -22,7 +22,7 @@ These are where work happens. Everything else is a clone of one of them or a ref
 | `noah-re/opie-vendor` | `noah-libs-work` | reconstructed Opie, Noah libraries and apps; a worktree of `noah-re/opie` | `llm-opie` |
 | `noah-re/qt-2.3.10` | `llm` | reconstructed vendor Qt/Embedded 2.3.10 | `llm-qt-2.3.10-re` |
 | `noah-re/build/tc412` | `main` | rebuild of the vendor toolchain (GCC 4.1.2, glibc 2.3.6) | **nowhere** |
-| `noah-qws` | `main` (contains `windows`) | native Qt/Embedded 2 desktop, patches for the three clones below | **nowhere** |
+| `noah-qws` | `main` (contains `windows`) | native Qt/Embedded 2 desktop; `scripts/setup.sh` clones the three trees below from `noah-repo/repos` | **nowhere** |
 | `noah-port` | `main` | Qt 6 ports; deprecated in favour of `noah-qws`. A repository of its own: a rewrite, not a branch of `opie` | `llm-noah-port` |
 
 `llm-qemu` serves three separate lines of work, one per checkout; its default branch `llm` is the
@@ -31,18 +31,15 @@ same commit as `qt-display`.
 ## Derived clones
 
 Copies of a main repository with changes on a branch, which is pulled into `repos/`, see
-[unified.md](unified.md). `noah-qws` also keeps its commits as patch files and was asked to drop them.
+[unified.md](unified.md).
 
 | Checkout | Branch | Cloned from | Base | Kept as |
 |---|---|---|---|---|
 | `qemu-virt-nx/qemu` | `noah-virt-nx` | `qemu-virt/qemu` | head of `qt-display` | branch only; merged into `qt-display` |
-| `noah-qws/qemu` | `noah-qws` | `qemu-user/qemu` | `005325efea` | `noah-qws/patches/qemu` (3) |
-| `noah-qws/qt-2.3.10` | `noah-qws` | `noah-re/qt-2.3.10` | `f45604c` | `noah-qws/patches/qt-2.3.10` (14) |
-| `noah-qws/opie-vendor` | `noah-qws` | `noah-re/opie` | `b6c308258` | `noah-qws/patches/opie-vendor` (46) |
+| `noah-qws/qemu` | `noah-qws` | `noah-repo/repos/qemu` | head of `noah-11.0.0` | branch only; merged into `noah-11.0.0` |
+| `noah-qws/qt-2.3.10` | `noah-qws` | `noah-repo/repos/qt-2.3.10` | on top of `main` | branch only |
+| `noah-qws/opie-vendor` | `noah-qws` | `noah-repo/repos/opie` | on top of `main` | branch only |
 | `noah-re/vm/virt/src/qemu` | detached | `qemu-virt/qemu` | `8c4b4fd9fd` | unchanged, published in `llm-qemu` |
-
-The `noah-qws` clones also have branches named `noah-qws-<base>` and `noah-qws-old`: the same
-patches on earlier bases.
 
 ## Reference copies
 

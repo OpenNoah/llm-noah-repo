@@ -6,7 +6,8 @@ The clones are not in git, and other sessions only fetch from them.
 
 The sessions work in their own local clones (decided on 2026-12-23; one shared clone would save about 3 GB for
 QEMU, but tie them together). Each builds from the head of its own branch, not from a pinned commit; `qemu-virt-nx`
-does so since 2026-12-23, `noah-qws` was asked to. From time to time the sessions are asked to merge each other's changes, which are then pulled
+and `noah-qws` do so since 2026-12-23. **`noah-qws` sets up its trees from the clones here** (`qemu` `noah-11.0.0`,
+`opie` and `qt-2.3.10` `noah-qws`), so pull when it has new commits, or a fresh setup may not build. From time to time the sessions are asked to merge each other's changes, which are then pulled
 here.
 
 `NoahSplit` is the exception: `repos/NoahSplit` is the only checkout of the Zig version, so changes are made and
@@ -39,5 +40,5 @@ build, and none of the `.cpp` files compiles with Qt 6.
 | Merge | State |
 |---|---|
 | `opie`, `qt-2.3.10`: `noah-qws` | on top of the current `main`. The Opie branch builds natively on x86-64; its apps were run on the previous base only |
-| `qemu` `noah-11.0.0`: `noah-qws` | pulled (`01830672dd`). `mipsel-linux-user` builds and runs newecdic. `mipsel-softmmu` needs a build option, see [todo.md](todo.md) |
+| `qemu` `noah-11.0.0`: `noah-qws` | pulled (`57ee88fb83`): vendor programs with LinuxThreads threads now run in `mipsel-linux-user`, as that session tested. `mipsel-softmmu` needs a build option, see [todo.md](todo.md) |
 | `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged and tested by both sessions; `2ef09c12c9` is also the head of `qt-display` in `qemu-virt`. On Linux with GCC: NP1380 1.7.1, NP1501, NP2150 and NP6800+ boot to the desktop in the Qt window (on Xvfb), with input, resizing and recorded sound working. Switch build: NP1501 boots in a simulator. Not tested: a real Switch, a real desktop session, sound devices and network use, Clang, `make check` |
