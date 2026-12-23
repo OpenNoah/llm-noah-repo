@@ -1,0 +1,4 @@
+# Vendor files handed over by the NAS requests
+/requests/nas-results/files/
+
+/tmp/
