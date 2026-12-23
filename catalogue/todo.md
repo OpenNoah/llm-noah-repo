@@ -34,6 +34,9 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 
 ## Smaller things
 
+- QEMU 11.0.0 with only `--target-list=mipsel-softmmu` does not compile here: `ui/qt-guest-frame.cpp` does not find
+  `qapi/util.h`. It was so before the merge. `--extra-cxxflags="-iquote <source>/include"` helps; the fix belongs to
+  the `qemu` workspace.
 - The wiki on GitHub is newer than the clones in the workspaces; `repos/OpenNoah.github.io.wiki` is current.
 - Several remotes point elsewhere than where the branch is published, see [repos.md](repos.md).
 - 9 overlays in `noah-re/vm/virt/img` cannot be used: their base images

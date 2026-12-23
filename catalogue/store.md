@@ -6,7 +6,7 @@
 |---|---|
 | `assets/firmware/<model>/` | `upgrade.bin` packages from the NAS: `scripts/fetch-firmware.sh`, list in [nas-firmware.tsv](nas-firmware.tsv) |
 | `assets/rootfs/<model>/` | root file system archives. Unpack with sudo, for owners and device nodes |
-| `assets/data/<model>-<version>/` | single files from a firmware that a project needs. `np1100-3.3.73/longman.bin` (with `longman_index.bin`, `longman_hy.bin`): the data of 朗文双解 (`longman`), which np1501 lacks. Header, index and sort table fit the format in `lmec.c`; not tried with the app |
+| `assets/data/<model>-<version>/` | single files from a firmware that a project needs. `np1100-3.3.73/longman.bin` (with `longman_index.bin`, `longman_hy.bin`): the data of 朗文双解 (`longman`), which np1501 lacks. Its title is 《朗文双解活用词典》 and the header and index fit the format in `lmec.c` (63854 entries), but the entries do not start with a length as described there, and the sort table has only 26284 numbers. So it may be an older version of the format. Not tried with the app |
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 
 `<model>-fullrootfs.tar.xz` is the complete tree with the other partitions at their mount points; the other

@@ -15,8 +15,12 @@ The clones are not in git, and other sessions only fetch from them.
 
 Both QEMU versions have a Switch port, so they are not merged with each other.
 
-Not merged on purpose, kept as remote branches: `qemu-user/llm` in `opie` (one commit on the Opie of 2014, the
-others start from 2005) and the `windows` branches of `noah-qws` (they look superseded; not yet confirmed).
+Not merged on purpose, kept as a remote branch: `qemu-user/llm` in `opie` (one commit on the Opie of 2014, the
+others start from 2005). The `windows` branches of `noah-qws`'s Opie and Qt are superseded by its `noah-qws`
+branches, as that session confirmed, and are not cloned.
+
+The `noah-qws` branches are for host builds. Nobody has built them for MIPS, and some of their changes are not
+behind a condition, so the comparison with the vendor's binaries only holds for `main`.
 
 `noah-port` is a rewrite for Qt 6 without shared history, so it is a clone of its own. It is deprecated
 in favour of `noah-qws`. Its last sources for VLE (commit `fe8bbfd`, 38 files) are a record only: not in the
@@ -26,6 +30,6 @@ build, and none of the `.cpp` files compiles with Qt 6.
 
 | Merge | State |
 |---|---|
-| `opie`, `qt-2.3.10`: `noah-qws` | on top of the current `main` |
-| `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged by that session (its branch `noah-main`), its report and the pull are pending |
-| `qemu` `noah-11.0.0`: `noah-qws` | merged by that session (its branch `noah-main`), being built, the pull is pending |
+| `opie`, `qt-2.3.10`: `noah-qws` | on top of the current `main`. The Opie branch builds natively on x86-64; its apps were run on the previous base only |
+| `qemu` `noah-11.0.0`: `noah-qws` | pulled (`01830672dd`). `mipsel-linux-user` builds and runs newecdic. `mipsel-softmmu` needs a build option, see [todo.md](todo.md) |
+| `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged by that session (`2ef09c12c9`), a minimal host build passes; not pulled until its other tests are done |
