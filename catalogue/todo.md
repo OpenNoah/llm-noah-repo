@@ -10,7 +10,7 @@ No remote repository was found for these. The NAS may have a backup of some (req
 | Checkout | Commits | Notes |
 |---|---|---|
 | `noah-re/np1501` | 883 | all reverse engineering notes and scripts; also 2 changed and 18 untracked entries. Contains decompiled vendor code: decide before publishing |
-| `noah-qws` | 83 | its branches of QEMU, Qt and Opie are also only here and in `repos/`, no longer kept as patches. **Do not publish `noah-qws` yet:** its history (`1639c90` to `b004dbb`) holds a patch with pieces of the old translation engines, see [unified.md](unified.md); the user was asked whether to rewrite it |
+| `noah-qws` | 83 | its branches of QEMU, Qt and Opie are also only here and in `repos/`, no longer kept as patches |
 | `noah-re/build/tc412` | 6 | |
 | `qemu-virt-nx` | 9 | |
 | `qemu-virt/scripts` | 3 | |

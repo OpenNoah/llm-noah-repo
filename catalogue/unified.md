@@ -47,4 +47,5 @@ build, and none of the `.cpp` files compiles with Qt 6.
 
 The two translation engines of `translate` (中软译星, a commercial product) are not part of `opie`. `noah-re` removed
 them from the history on 2026-12-23 at the user's request; `noah-qws` and `main` here followed the same day. Do not
-merge anything that contains commit `afd2c65e3`. `make ENGINEDIR=dir` builds `translate` with sources kept outside git.
+merge anything that contains commit `afd2c65e3`. `noah-qws` had pieces of them in a patch file and rewrote its `main`
+without it on the same day: do not merge its old commit `1639c90` either. `make ENGINEDIR=dir` builds `translate` with sources kept outside git.
