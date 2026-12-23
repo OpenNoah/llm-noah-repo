@@ -8,7 +8,8 @@ This session keeps the repositories and assets of the Noah projects.
 - Numbers that change daily (commits ahead, changed files) belong in the scripts' output. Where a page
   needs one, give its date.
 - The other workspaces belong to their own sessions: read them, ask the session for changes.
-- The sessions keep working in their own local clones. Once in a while, when `scripts/pull-repos.sh` shows commits
+- Each project builds from the head of a branch in its own local clone. Its scripts do not pin commit IDs and keep
+  no patch files of what is on a branch. Once in a while, when `scripts/pull-repos.sh` shows commits
   that are not merged, ask their sessions to merge them and to test the result, then pull it.
 - Vendor files, the clones and the address of the NAS stay out of git (`assets/`, `repos/`, `local.env`).
 - Windows builds are not handled on this machine: do not ask the sessions to test them.

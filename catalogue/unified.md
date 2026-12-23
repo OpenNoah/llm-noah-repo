@@ -5,7 +5,8 @@
 The clones are not in git, and other sessions only fetch from them.
 
 The sessions work in their own local clones (decided on 2026-12-23; one shared clone would save about 3 GB for
-QEMU, but tie them together). From time to time they are asked to merge each other's changes, which are then pulled
+QEMU, but tie them together). Each builds from the head of its own branch, not from a pinned commit; `qemu-virt-nx`
+and `noah-qws` were asked on 2026-12-23 to change their setup scripts to that. From time to time the sessions are asked to merge each other's changes, which are then pulled
 here.
 
 `NoahSplit` is the exception: `repos/NoahSplit` is the only checkout of the Zig version, so changes are made and
