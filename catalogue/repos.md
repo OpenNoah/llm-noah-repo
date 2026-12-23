@@ -39,7 +39,7 @@ Copies of a main repository with changes on a branch, which is pulled into `repo
 | `noah-qws/qemu` | `noah-qws` | `noah-repo/repos/qemu` | head of `noah-11.0.0` | branch only; merged into `noah-11.0.0` |
 | `noah-qws/qt-2.3.10` | `noah-qws` | `noah-repo/repos/qt-2.3.10` | on top of `main` | branch only |
 | `noah-qws/opie-vendor` | `noah-qws` | `noah-repo/repos/opie` | on top of `main` | branch only |
-| `noah-re/vm/virt/src/qemu` | detached | `qemu-virt/qemu` | `8c4b4fd9fd` | unchanged, published in `llm-qemu` |
+| `noah-re/vm/virt/src/qemu` | `qt-display` | `qemu-virt/qemu` | head of `qt-display` | unchanged, no commits of its own; updated on 2026-12-23 |
 
 ## Reference copies
 

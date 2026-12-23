@@ -29,7 +29,7 @@ noah-re/build/tc412	main	-	-
 noah-re/mipseltools-gcc412-lnx26	master	https://github.com/OpenNoah/mipseltools-gcc412-lnx26.git	master
 noah-re/OpenNoah.github.io	main	https://github.com/OpenNoah/OpenNoah.github.io.git	main
 noah-re/OpenNoah.github.io.wiki	master	https://github.com/OpenNoah/OpenNoah.github.io.wiki.git	master
-noah-re/vm/virt/src/qemu	HEAD	https://github.com/OpenNoah/llm-qemu.git	qt-display
+noah-re/vm/virt/src/qemu	qt-display	https://github.com/OpenNoah/llm-qemu.git	qt-display
 noah-qws	main	-	-
 noah-qws	windows	-	-
 noah-qws/qemu	noah-qws	-	-
