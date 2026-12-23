@@ -33,6 +33,9 @@ programs were made for. NP1501 1.3.4 no longer has it.
 
 ## State on 2026-12-23
 
+Images without a path are in `assets/images/<model>/`. Each finished build passed `e2fsck` and has its
+`-build.log` there. None of the new images has been booted yet.
+
 | Model | Firmware | Archives | Raw image |
 |---|---|---|---|
 | NP1380 | 1.7.1 full | 1.6.0, no user disk | `qemu-virt/np1380/np1380-rootfs.img` (1.6.0) |
@@ -42,7 +45,9 @@ programs were made for. NP1501 1.3.4 no longer has it.
 | NP6800+ | 1.0.9 in `qemu-virt/np6800p` | see `NOTES.md` there | `qemu-virt/np6800p/np6800p-rootfs.img` |
 | NP6800 | 1.0.13 | – | – |
 | NP1300, NP5000 | 2.3.0, 1.3.55 | to be built | to be built |
-| NP1000, NP1100, NP1200 | 1.4.85, 3.3.73 and 3.3.74, 1.2.42 and 1.2.43 | – | – |
+| NP1100 | 3.3.74, 3.3.73 | 3.3.74, rest from 3.3.73 | `np1100-3.3.74-rootfs.img`, `-udisk.img` |
+| NP1000 | 1.4.85, 1.3.50 | 1.4.85, Settings (empty) from 1.3.50 | `np1000-1.4.85-rootfs.img`, `-udisk.img` |
+| NP1200 | 1.2.43, 1.2.42 | being built: 1.2.43, rest from 1.2.42 | being built |
 
 ## Packages with and without user disk
 
