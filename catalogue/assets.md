@@ -1,7 +1,7 @@
 # Assets
 
 Firmware, disk images, archives and toolchains, none of them in git. As of 2026-12-23.
-[assets.tsv](assets.tsv) has size and SHA-256 of the 91 most important files; check them with
+[assets.tsv](assets.tsv) has size and SHA-256 of the 90 most important files; check them with
 `scripts/check-assets.sh`. For the archive on the NAS see [nas.md](nas.md).
 
 Most of it is the vendor's copyrighted material and must not go into a public repository.
@@ -14,9 +14,9 @@ Firmware packages are in `noah-repo/assets/firmware/<model>/`, archives in `noah
 | Device | Firmware package | Disk image for the real-hardware machine | Root file system for noah-virt | Archives by partition |
 |---|---|---|---|---|
 | NP1501 | 1.4.0 | snapshots on the NAS | `qemu-virt/np1501/np1501-rootfs.qcow2` | yes |
-| NP1380 | 1.7.1 | 1.7.1: `qemu-virt/np1380-sim/nand_upgrade-full-1.7.1_calibrated.qcow2` | `qemu-virt/np1380/np1380-rootfs.qcow2` (1.6.0) | yes (1.6.0) |
+| NP1380 | 1.7.1 | deleted | `qemu-virt/np1380/np1380-rootfs.qcow2` (1.6.0) | yes (1.6.0) |
 | NP2150 | 1.4.55 | only on the NAS | `qemu-virt/np2150/np2150-rootfs.qcow2` | yes |
-| NP6800(+) | 1.0.9, 1.0.13 | 1.0.9 and 1.0.13: `qemu-virt/np6800p/upgrade-*.qcow2` | `qemu-virt/np6800p/np6800p-rootfs.qcow2` | yes |
+| NP6800+, NP6800 | 1.0.9, 1.0.13 | deleted | `qemu-virt/np6800p/np6800p-rootfs.qcow2` (1.0.13) | see [store.md](store.md) |
 | NP1300 | 1.1.58: `noah-re/np1501/vendor-arch/NP1300-sys-1.1.58/upgrade.bin` | – | – | – |
 | NP1500, NP1380 1.7.1 and older models | see [store.md](store.md) | | | |
 

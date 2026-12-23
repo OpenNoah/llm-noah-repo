@@ -49,4 +49,4 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 ## Ideas from the NAS
 
 - Give `noah-qws` the optics courseware from the np1380 user disk.
-- Write a build step for NP6800 1.0.13 (disk partitions). Boot the new images, see [store.md](store.md).
+- Boot the new images, NP6800+ 1.0.9 first, see [store.md](store.md).

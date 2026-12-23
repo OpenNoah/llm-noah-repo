@@ -45,8 +45,8 @@ booted to the desktop by `qemu-virt`; the other new images have not been booted 
 | NP1500 | 1.4.0 | 1.4.0 | `np1500-1.4.0-rootfs.img`, `-udisk.img` |
 | NP1501 | 1.4.0 | 1.4.0, twice (see below) | `np1501-1.4.0-rootfs.img`; `qemu-virt/np1501/np1501-rootfs.img` |
 | NP2150 | 1.4.55 | 1.4.55 | `qemu-virt/np2150/np2150-rootfs.img` |
-| NP6800+ | 1.0.9 | 1.0.9, see `qemu-virt/np6800p/NOTES.md` | `qemu-virt/np6800p/np6800p-rootfs.img` |
-| NP6800 | 1.0.13 | – | – |
+| NP6800+ | 1.0.9 | 1.0.9 | `np6800p-1.0.9-rootfs.img`, `-udisk.img` |
+| NP6800 | 1.0.13 | 1.0.13 | `np6800-1.0.13-rootfs.img`, `-udisk.img`; `qemu-virt/np6800p/np6800p-rootfs.img` |
 | NP1300 | 2.3.0 | 2.3.0 | `np1300-2.3.0-rootfs.img`, `-udisk.img` |
 | NP5000 | 1.3.55 | 1.3.55, no user disk | `np5000-1.3.55-rootfs.img` |
 | NP1100 | 3.3.74, 3.3.73 | 3.3.74, rest from 3.3.73 | `np1100-3.3.74-rootfs.img`, `-udisk.img` |
@@ -68,14 +68,33 @@ what it lacks comes from the newest earlier package that has it. From the segmen
 | NP1200 | 1.2.43 | Settings, UsrFS, user disk | 1.2.42, from the [vendor's site](vendor-site.md) (not on the NAS) |
 | NP5000 | 1.3.55, the only one | user disk | nowhere |
 
-NP6800 is not in the table: its segments are disk partitions and were not checked.
+NP6800 1.0.13 and NP6800+ 1.0.9 lack nothing; their segments are the partitions of an SD/MMC disk.
 
 `build-rootfs.sh` handles packages with UBIFS volumes. As a test it built NP1501 1.4.0 again: names, sizes, owners,
 modes and times of all 27970 entries are the same as in the older archive, except the times of the 5 device nodes.
 `build-rootfs-nand.sh` does the same for NP1000, NP1100 (YAFFS2, `yaffs-extract.py`) and NP1200 (ext2). The user disk
 of NP1100 and the NP1200 volumes are blocks in mixed order, `nand-blocks.py` sorts them. One page of the NP1200 Data
 volume has a flipped bit in its block number, so that package was read from a real device's NAND; all its file
-systems pass `e2fsck`. NP6800 is still to do.
+systems pass `e2fsck`.
+
+`build-rootfs-mmc.sh` does the same for NP6800 and NP6800+. Its 1.0.13 archive has the same files as the older one made
+from a disk image, and 1.0.9 was compared with the partitions of its package.
+
+## NP6800 and NP6800+
+
+Two devices with separate version numbers; **the NP6800+ is the one wanted** (decided on 2026-12-23), it replaced the
+NP6800 and adds a touch screen. The app `productinfo` in each package names the device.
+
+| | NP6800 | NP6800+ |
+|---|---|---|
+| Newest Linux package | 1.0.13 of 2011-11-29 | 1.0.9 of 2012-01-05 |
+| Pointer in `/etc/runOpie` | USB mouse, `/dev/ttyS2` | touch panel `/dev/jz_ts`, USB mouse |
+| `/var` | symlink to `Settings/var` | a text file `link Settings/var`, a vendor mistake kept in the archive |
+
+Tag `np6800`, boot loader, updater and kernel modules are the same; the kernel in segment 2, Qt, most apps and some data
+differ. Until 2026-12-23 the archives of 1.0.13 were kept here as NP6800+ 1.0.9 by mistake; `np6800p-rootfs` in
+`qemu-virt` is 1.0.13 too. The packages of the NP6800(+) 提升版 on the vendor's site (products 133 and 136) are
+`.idx`/`.mo1` files like those of the NOAHOS-V2 models, so probably not Linux; their contents were not looked at.
 
 NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 2026-12-23 in
 `repos/NoahSplit`; `split-package.py` takes both as well:

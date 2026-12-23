@@ -54,6 +54,7 @@ scripts/pull-repos.sh              # update the clones, show what is not merged
 scripts/fetch-firmware.sh          # download missing firmware from the NAS (needs local.env)
 scripts/build-rootfs.sh            # upgrade.bin to root file system archive and disk image
 scripts/build-rootfs-nand.sh       # the same for NP1000, NP1100 and NP1200
+scripts/build-rootfs-mmc.sh        # the same for NP6800 and NP6800+
 ```
 
 They never write to the other workspaces. The lists behind them are the `.tsv` files in `catalogue/`.

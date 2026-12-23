@@ -21,11 +21,6 @@ fc9fd37bf4721478ef0a025178043059888ff0a711b3522f7096eaa161d59484	448778968	rootf
 4d4846f8f10888ea5415a4634354d56f28c4e9d383177be3406bbad0e3025911	220507888	rootfs-archive	noah-repo/assets/rootfs/np2150/np2150-Data.tar.xz
 f85d34b4908ce087741d026112906c53235082f2a5bd28e1a2a4f64af36feb20	1166919288	rootfs-archive	noah-repo/assets/rootfs/np2150/np2150-udisk.tar.xz
 6f7a57135468a467125de2d2c7e64d90bf7dddb7f5ab575e90a0d8e409d423ff	953184000	rootfs-archive	noah-repo/assets/rootfs/np2150/np2150-fullrootfs.tar.xz
-4f20b3d2854f6254e952fa531ae4ca3be3a1a615d4f29c548b535c42d3faef7c	27446136	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-p2-rootfs.tar.xz
-da1354129dc54ed8c885c9e5867c84926c9527e85ff39910c717cf524017d89d	172456008	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-p5-ProgFS.tar.xz
-0ad25dbc3c2729bc2aca0004a1275dba9d59f0e2f7db15f55974b9fa330cf58c	519837484	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-p6-Data.tar.xz
-cfad61a4175b616d29c56f6ec544443632c831dd67fc42b84aa8cc39420e7c27	1260824068	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-p7-udisk.tar.xz
-bd7d6951b278e60f689563179d6a18c99d247078ec3ec985e811ec1472e2f7a7	1975959716	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-fullrootfs.tar.xz
 59fc4d541b64685aa6fa3dfd0964d10ff8650f11935b17850e3bef7ec340d3da	588745182	vendor-archive	noah-re/np1501/vendor-arch/NP1300-sys-for-xLab.7z
 82f6ecdcb1be83d8fab685cdaf67b208332f74762d21f8af49ceba9059e6ced0	230467422	vendor-archive	noah-re/np1501/vendor-arch/xLab-np-v0-0-5.tar.bz2
 a1ecb2ecf20feee061cca9162e29e9f904a7c146266968cae6eb0077af46b301	69491571	toolchain	noah-re/build/tc412/ingenic/jz-crosstools-src.tar.bz2
@@ -90,3 +85,7 @@ d0e82188e0db6ff15fcae1082d7b1c755f11e0d0e1a75f28d29ad3a681e5b11c	874965809	firmw
 c8eed92db4540b9244536384c9a8b1ebac553e09b4b5082128d0b0787f3850a6	89406952	data	noah-repo/assets/data/vendor-site/动漫词典.bin
 6f854d03edc65c28bf383e1584c3ce3ac942b776d5aa30bbfe0ab9612b222163	590539764	rootfs-archive	noah-repo/assets/rootfs/np5000/np5000-1.3.55-fullrootfs.tar.xz
 7ac1fc7fda0d0f525bea7d6546f1e9fd72124c77c412387dc3f78e9a71d0faa1	4294967296	rootfs-image	noah-repo/assets/images/np5000/np5000-1.3.55-rootfs.img
+0219df562a008a2e8504daa774a16fcf23e2d6df2d03106ef2537ea4f6d02d54	1982921460	rootfs-archive	noah-repo/assets/rootfs/np6800/np6800-1.0.13-fullrootfs.tar.xz
+505cdfff52a23f450615c1241dac18b6cfb86527a9c61916e29d874f69e44bed	1259087320	rootfs-archive	noah-repo/assets/rootfs/np6800/np6800-1.0.13-udisk.tar.xz
+5656ad8c483f78e248f7e2f2fc018c4254940e9c8fe351999cb4f4213b32200f	2212989872	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-1.0.9-fullrootfs.tar.xz
+af12637183d2346072283c0d6b985340e02e3451781562b07fa0be5815107b4d	1493046900	rootfs-archive	noah-repo/assets/rootfs/np6800p/np6800p-1.0.9-udisk.tar.xz

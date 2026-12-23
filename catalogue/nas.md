@@ -16,7 +16,7 @@ names and sizes are known. Open questions are in [../requests/nas-requests.md](.
 | `upgrade.bin/binary/NP1380/split/UsrDisk.tar.xz` | `noah-qws`, `noah-re`: lab courseware missing in np1501, see below |
 | `upgrade.bin/binary/NP1380/upgrade-full-*.bin` (1.5.7, 1.6.0, 1.7.0, 1.7.1) | complete np1380 firmware; `qemu-virt` built its np1380 image from a 1.6.0 device backup, without a user disk |
 | `upgrade.bin/binary/NP1300/` (1.1.61, 2.3.0, unpacked), `NP1300化学实验室v2.1升级包.rar`, `NP1300宠物学园单独模块V1.1.68升级包.rar` | `noah-re`: other builds of the chemistry lab and the pet game |
-| `upgrade.bin/binary/NP6800/upgrade-1.0.13.bin` | `qemu-virt`: the original package of version 1.0.13; locally there is only a reassembled image with damaged partitions |
+| `upgrade.bin/binary/NP6800/upgrade-1.0.13.bin` | `qemu-virt`: the original package of version 1.0.13 (now in the store) |
 | `qemu/noah-np2150-*.7z` | QEMU 11.0 (`noah-11.0.0`): disk image for a machine it has, but for which there is no image locally |
 | `TF Card C4/辞典/用户词典/牛津词典.ox` | `noah-qws`, `noah-re`: data of 牛津词典. Already in use there |
 | `Archive/src/opie-source-1.2.0.tar.bz2`, `qt-embedded-2.3.10-free.tar.gz`, `qtopia-free-1.5.0.orig.tar.bz2` | `noah-re`: original sources of the versions the vendor started from (its Opie build tree is named `opie-1.2.0`) |
