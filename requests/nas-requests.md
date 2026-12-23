@@ -17,6 +17,7 @@ firmware, and run the reconstructed apps on a PC. See `README.md`, and `catalogu
 already known about the NAS.
 
 Useful to know:
+- Skip NP2300+, NP7000(+) and NP8000 in all requests: they run NOAHOS-V2, not Linux.
 - `mkpkg`, `ubifs` and `nimg` from <https://github.com/OpenNoah/llm-NoahSplit> unpack `upgrade.bin`
   packages. The user disk (udisk) in them is a FAT32 image with GBK file names: mount with
   `codepage=936,iocharset=utf8`. Its segment has to be unwrapped with `ubifs unref --tag=<model>`.
@@ -58,7 +59,7 @@ The np1501 binaries are stripped, so names of static functions and local classes
 with symbols or debug information, of any version or model, would help the reconstruction a lot.
 
 - Go through the ELF files in the firmware root file systems (at least NP1000 to NP1500, NP2150,
-  NP2300+, NP5000, NP6800, NP7000), device backups (`Archive/Backup`, `NP2150/backup_initial`,
+  NP5000, NP6800), device backups (`Archive/Backup`, `NP2150/backup_initial`,
   `NP2300`), hack packages, `misc/PokeBox` and `.ipk` files.
 - Report every vendor program or library that is `not stripped` or has `.symtab`, `.debug_*` or
   `.stab*` sections. Interesting: `qpe`, `libqte*`, `libqpe*`, `libnm*`, `libdict*`, `lib*Engine*`,
@@ -74,7 +75,7 @@ and what it is. In particular:
 - `qemu-virt-20261223-030639.7z`: does it include `PLAN.md`, `scripts/` or `kernel/`? These are not
   published anywhere, and this may be their only backup.
 - `noah-np1501-qws-20261223-035227.7z`: does it include sources of noah-qws, or only binaries?
-- `noah-np2300+-*`, `noah-np6800-*`, `noah-np7000-*`, `noah-np7000+-*`: which firmware version, and
+- `noah-np6800-*`, `noah-np2150-*`: which firmware version, and
   are the disk images raw or qcow2?
 
 ## 5. Firmware inventory → `5-firmware.tsv`

@@ -15,7 +15,9 @@ Most of it is the vendor's copyrighted material and must not go into a public re
 | NP2150 | 1.4.55: `qemu-virt/np2150/upgrade-1.4.55.bin` | only on the NAS | `qemu-virt/np2150/np2150-rootfs.qcow2` | `qemu-virt/np2150/archives/` |
 | NP6800(+) | 1.0.9: `qemu-virt/np6800p/upgrade-1.0.9.bin` | 1.0.9 and 1.0.13: `qemu-virt/np6800p/upgrade-*.qcow2` | `qemu-virt/np6800p/np6800p-rootfs.qcow2` | `qemu-virt/np6800p/archives/` |
 | NP1300 | 1.1.58: `noah-re/np1501/vendor-arch/NP1300-sys-1.1.58/upgrade.bin` | – | – | – |
-| NP1500, NP2300+, NP7000 | only on the NAS | only on the NAS (NP1500: none seen) | – | – |
+| NP1500 | 1.4.0: `noah-repo/assets/firmware/np1500/` | – | – | – |
+
+NP2300+, NP7000(+) and NP8000 are left out: they do not run Linux, see [nas.md](nas.md).
 
 - `NOTES.md` in each `qemu-virt/np*` directory says how the images were made and how to make them again.
 - `qemu-virt/np6800p/upgrade-1.0.9.bin` is needed by the NoahSplit tests. Its notes say: do not delete.

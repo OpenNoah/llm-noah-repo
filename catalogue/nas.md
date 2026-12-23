@@ -17,7 +17,7 @@ names and sizes are known. Open questions are in [../requests/nas-requests.md](.
 | `upgrade.bin/binary/NP1380/upgrade-full-*.bin` (1.5.7, 1.6.0, 1.7.0, 1.7.1) | complete np1380 firmware; `qemu-virt` built its np1380 image from a 1.6.0 device backup, without a user disk |
 | `upgrade.bin/binary/NP1300/` (1.1.61, 2.3.0, unpacked), `NP1300化学实验室v2.1升级包.rar`, `NP1300宠物学园单独模块V1.1.68升级包.rar` | `noah-re`: other builds of the chemistry lab and the pet game |
 | `upgrade.bin/binary/NP6800/upgrade-1.0.13.bin` | `qemu-virt`: the original package of version 1.0.13; locally there is only a reassembled image with damaged partitions |
-| `qemu/noah-np2150-*`, `noah-np2300+-*`, `noah-np7000-*`, `noah-np7000+-*` (`.7z`) | `qemu/OpenNoah-qemu`: disk images for machines it has, but for which there is no image locally |
+| `qemu/noah-np2150-*.7z` | `qemu/OpenNoah-qemu`: disk image for a machine it has, but for which there is no image locally |
 | `TF Card C4/辞典/用户词典/牛津词典.ox` | `noah-qws`, `noah-re`: data of 牛津词典. Already in use there |
 | `Archive/src/opie-source-1.2.0.tar.bz2`, `qt-embedded-2.3.10-free.tar.gz`, `qtopia-free-1.5.0.orig.tar.bz2` | `noah-re`: original sources of the versions the vendor started from (its Opie build tree is named `opie-1.2.0`) |
 | `Archive/src/kernel/linux-2.6.24.3-jz-20091224.patch.gz` | kernel patch between the three that are here |
@@ -27,7 +27,14 @@ names and sizes are known. Open questions are in [../requests/nas-requests.md](.
 | `ipkg/`, `Archive/1380hack/`, `misc/PokeBox/` | community programs, for testing emulators |
 
 Firmware for models no project covers yet: NP810, NP890, NP950, NP960, NP970, NP980, NP990, NP1000,
-NP1100, NP1200, NP5000, NP8000, NE350.
+NP1100, NP1200, NP5000, NE350.
+
+### Models without Linux: ignored
+
+NP2300+, NP7000, NP7000+ and NP8000 run NOAHOS-V2, the vendor's own system, so the Linux, Opie and
+noah-virt work does not apply to them. Sources: the OpenNoah wiki (NP7000-Software); the boot loader in the
+NP2300+ package. For NP8000 it is inferred from the package, which has the same format and areas.
+Which system the NP8xx and NP9xx models and the NE350 run has not been checked.
 
 ## Courseware from the np1380
 
