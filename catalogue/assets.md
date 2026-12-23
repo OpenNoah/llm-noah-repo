@@ -1,7 +1,7 @@
 # Assets
 
 Firmware, disk images, archives and toolchains, none of them in git. As of 2026-12-23.
-[assets.tsv](assets.tsv) has size and SHA-256 of the 93 most important files; check them with
+[assets.tsv](assets.tsv) has size and SHA-256 of the 91 most important files; check them with
 `scripts/check-assets.sh`. For the archive on the NAS see [nas.md](nas.md).
 
 Most of it is the vendor's copyrighted material and must not go into a public repository.
@@ -13,7 +13,7 @@ Firmware packages are in `noah-repo/assets/firmware/<model>/`, archives in `noah
 
 | Device | Firmware package | Disk image for the real-hardware machine | Root file system for noah-virt | Archives by partition |
 |---|---|---|---|---|
-| NP1501 | 1.4.0 | `qemu-user/np1501/nand_base.raw` (NAND), `mmc_base.qcow2` (SD card) | `qemu-virt/np1501/np1501-rootfs.qcow2` | yes |
+| NP1501 | 1.4.0 | snapshots on the NAS | `qemu-virt/np1501/np1501-rootfs.qcow2` | yes |
 | NP1380 | 1.7.1 | 1.7.1: `qemu-virt/np1380-sim/nand_upgrade-full-1.7.1_calibrated.qcow2` | `qemu-virt/np1380/np1380-rootfs.qcow2` (1.6.0) | yes (1.6.0) |
 | NP2150 | 1.4.55 | only on the NAS | `qemu-virt/np2150/np2150-rootfs.qcow2` | yes |
 | NP6800(+) | 1.0.9, 1.0.13 | 1.0.9 and 1.0.13: `qemu-virt/np6800p/upgrade-*.qcow2` | `qemu-virt/np6800p/np6800p-rootfs.qcow2` | yes |
@@ -24,8 +24,9 @@ NP2300+, NP7000(+) and NP8000 are left out: they do not run Linux, see [nas.md](
 
 - `NOTES.md` in each `qemu-virt/np*` directory says how the images were made and how to make them again.
 - The packages NP6800+ 1.0.9 and NP1501 1.4.0 are needed by the NoahSplit tests, `tests/parity.sh`.
-- NP1380 1.6.0 comes from a device backup, `qemu-user/np1380/backup-1.6.0.tar.bz2`. Its user disk is empty.
-- `qemu-user/np1501/noah-np1501-*.7z` and `mmc-*.7z` are snapshots of the emulated NP1501.
+- NP1380 1.6.0 (`np1380-fullrootfs.tar.xz` and the archives by partition without a version in the name) was made from a
+  device backup with an empty user disk. The local copy of the backup was deleted on 2026-12-23; the NAS has it as
+  `Archive/Backup/backup-1.6.0.tar.bz2`.
 
 The disk images for the real-hardware machine are **not needed** (decided on 2026-12-23): the user has copies elsewhere,
 and `noah-virt` replaces them. They are no longer checked by `check-assets.sh` and may be deleted.
@@ -36,8 +37,6 @@ and `noah-virt` replaces them. They are no longer checked by `check-assets.sh` a
 |---|---|
 | `noah-re/np1501/fullrootfs` | in use by the reconstruction's tests, which write to it |
 | `noah-qws/run/np1501-root` | run directory of noah-qws, vendor programs partly replaced |
-| `qemu-user/np1380/rootfs` | working copy, modified |
-| `qemu-user/np1380/rootfs_ref`, `rootfs_upd` | reference copies |
 | `qemu-virt/np1380/rootfs`, `np1501/rootfs`, `np2150/rootfs` | owned by root, as on the device |
 
 ## Toolchains and sources

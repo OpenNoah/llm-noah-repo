@@ -73,8 +73,8 @@ The full comparison is still to be done (request 6).
 
 - np1501 1.4.0, np2150 1.4.55 and np6800 1.0.9 firmware
 - all np1501 and np1380 root file system archives over 1 MB
-- the np1380 backup 1.6.0, and `qemu-user/np1380/rootfs.tar.xz`
-- the NAND and SD card snapshots of 2026-12-03
+- the np1380 backup 1.6.0 (deleted here on 2026-12-23)
+- the NAND and SD card snapshots of 2026-12-03 (deleted here on 2026-12-23)
 - the two xLab archives, the vendor toolchain and the Linux 2.6.24.3 sources
 
 Not found on the NAS under the same size: the np2150 and np6800 root file system archives, all root file
