@@ -9,7 +9,6 @@ set -euo pipefail
 [ $# -ge 3 ] || { sed -n '2,8p' "$0"; exit 2; }
 root=$(cd "$(dirname "$0")/.." && pwd)
 model=$1 name=$1-$2
-tools=$root/repos/NoahSplit/zig-out/bin
 rootfs=$root/assets/rootfs/$model images=$root/assets/images/$model
 mkdir -p "$root/tmp" "$rootfs" "$images"
 work=$(mktemp -d "$root/tmp/rootfs-$model.XXXXXX")
@@ -27,12 +26,15 @@ for i in 1 2; do
     [ -n "$pkg" ] || continue
     echo "== unpack $(basename "$pkg")"
     mkdir "$work/$i"
-    "$tools/mkpkg" --extract "$pkg" "$work/$i/pkg.cfg" >"$work/extract.log" 2>&1 ||
-        { tail -20 "$work/extract.log"; exit 1; }
-    grep -E "^(file|dev|fstype)=" "$work/$i/pkg.cfg" | paste - - -
+    python3 -I "$root/scripts/split-nand-package.py" "$pkg" "$work/$i"
 done
 
 mount_ro() { sudo mount -o "loop,ro,nodev,nosuid,noexec$2" "$1" "$work/mnt"; }
+# are these blocks with logical numbers (see nand-blocks.py), not YAFFS2 pages?
+blocks() {
+    [ $(($(stat -c %s "$1") % 270336)) -eq 0 ] &&
+        [ "$(od -An -tx4 -j2050 -N4 "$1")" = "$(od -An -tx4 -j2054 -N4 "$1")" ]
+}
 n=3
 for dir in / /mnt/Settings /mnt/ProgFS /mnt/Data /mnt/UsrFS; do
     n=$((n + 1))
@@ -43,7 +45,7 @@ for dir in / /mnt/Settings /mnt/ProgFS /mnt/Data /mnt/UsrFS; do
     [ -n "$seg" ] || { echo "== $dir: not in the packages"; continue; }
     echo "== $dir from ${seg#"$work"/}"
     sudo mkdir -p "$tree$dir"
-    if [ "$model" = np1200 ]; then
+    if blocks "$seg"; then
         python3 -I "$root/scripts/nand-blocks.py" "$seg" "$work/vol.img"
         /usr/sbin/e2fsck -fn "$work/vol.img" 2>/dev/null | tail -1
         mount_ro "$work/vol.img" ""
@@ -63,7 +65,7 @@ for i in 1 2; do
 done
 if [ -n "$seg" ]; then
     echo "== user disk from ${seg#"$work"/}"
-    if [ "$model" = np1100 ]; then
+    if [ "$model" != np1000 ]; then
         python3 -I "$root/scripts/nand-blocks.py" "$seg" "$work/udisk.img"
     else
         cp "$seg" "$work/udisk.img"         # NP1000: a plain FAT image

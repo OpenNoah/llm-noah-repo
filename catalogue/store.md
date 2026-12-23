@@ -42,7 +42,7 @@ programs were made for. NP1501 1.3.4 no longer has it.
 | NP6800+ | 1.0.9 in `qemu-virt/np6800p` | see `NOTES.md` there | `qemu-virt/np6800p/np6800p-rootfs.img` |
 | NP6800 | 1.0.13 | – | – |
 | NP1300, NP5000 | 2.3.0, 1.3.55 | to be built | to be built |
-| NP1000, NP1100, NP1200 | 1.4.85, 3.3.73 and 3.3.74, 1.2.43 | – | – |
+| NP1000, NP1100, NP1200 | 1.4.85, 3.3.73 and 3.3.74, 1.2.42 and 1.2.43 | – | – |
 
 ## Packages with and without user disk
 
@@ -56,7 +56,7 @@ what it lacks comes from the newest earlier package that has it. From the segmen
 | NP1300 | 2.3.0 | nothing, but its user disk is small (48 MB; 1.1.61 has 527 MB) | – |
 | NP1100 | 3.3.74, only the root file system and ProgFS | Settings, Data, UsrFS, user disk | 3.3.73 |
 | NP1000 | 1.4.85 | Settings | 1.3.50 |
-| NP1200 | 1.2.43 | user disk; its `fstab` has no Settings or UsrFS | perhaps 1.2.42 from the vendor's site, being downloaded |
+| NP1200 | 1.2.43 | Settings, UsrFS, user disk | 1.2.42, from the [vendor's site](vendor-site.md) (not on the NAS) |
 | NP5000 | 1.3.55, the only one | user disk | nowhere |
 
 NP6800 is not in the table: its segments are disk partitions and were not checked.
@@ -67,3 +67,6 @@ NP1380 1.7.1 (asked for by `qemu-virt`) are being built; NP1500, NP1300 and NP50
 of NP1100 and the NP1200 volumes are blocks in mixed order, `nand-blocks.py` sorts them. One page of the NP1200 Data
 volume has a flipped bit in its block number, so that package was read from a real device's NAND; all its file
 systems pass `e2fsck`. NP6800 is still to do.
+
+NoahSplit rejects NP1200 1.2.42 with "Checksum mismatch": the checksums of its segments marked `yaffs` do not cover
+the OOB areas. The package is fine (its MD5 is the vendor's); `split-nand-package.py` accepts both kinds.

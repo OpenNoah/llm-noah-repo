@@ -34,6 +34,7 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 
 ## Smaller things
 
+- NoahSplit (`qemu-virt`) could accept the checksums of NP1200 1.2.42, see [store.md](store.md).
 - QEMU 11.0.0 with only `--target-list=mipsel-softmmu` does not compile here: `ui/qt-guest-frame.cpp` does not find
   `qapi/util.h`. It was so before the merge. `--extra-cxxflags="-iquote <source>/include"` helps; the fix belongs to
   the `qemu` workspace.
