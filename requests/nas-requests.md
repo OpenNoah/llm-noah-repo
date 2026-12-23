@@ -32,11 +32,10 @@ Some reconstructed apps have no data to run on. Search everywhere, also inside a
 | App | File on the device | Search for |
 |---|---|---|
 | 动漫词典 `cartondic` | `mnt/UsrDisk/辞典/其他辞典/动漫词典/动漫词典.bin` | `动漫词典*`, `*动漫*` |
-| 朗文双解 `longman` | `mnt/Data/longman.bin` (not `longmandd.bin`, which is known) | `longman*`, `*朗文*` |
 | 多国语 `multinational` | dictionaries other than 汉日 | files in `辞典/其他辞典/多国语` |
 | 图书搜学 `HandBookcase` | book packs | `*.ssl` |
 
-For each find: path (archive and member), size, SHA-256. The first two matter most. Copy those two to
+For each find: path (archive and member), size, SHA-256. The first matters most. Copy it to
 `requests/nas-results/files/` if found (they are vendor files: git ignores that directory).
 
 `ssl/` is in `CATALOG.md` but not in the web listing. Does it exist, and what is in it?

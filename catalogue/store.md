@@ -6,6 +6,7 @@
 |---|---|
 | `assets/firmware/<model>/` | `upgrade.bin` packages from the NAS: `scripts/fetch-firmware.sh`, list in [nas-firmware.tsv](nas-firmware.tsv) |
 | `assets/rootfs/<model>/` | root file system archives. Unpack with sudo, for owners and device nodes |
+| `assets/data/<model>-<version>/` | single files from a firmware that a project needs. `np1100-3.3.73/longman.bin` (with `longman_index.bin`, `longman_hy.bin`): the data of 朗文双解 (`longman`), which np1501 lacks. Header, index and sort table fit the format in `lmec.c`; not tried with the app |
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 
 `<model>-fullrootfs.tar.xz` is the complete tree with the other partitions at their mount points; the other
@@ -42,5 +43,7 @@ what it lacks comes from the newest earlier package that has it. From the segmen
 
 NP6800 is not in the table: its segments are disk partitions and were not checked.
 
-`build-rootfs.sh` handles packages with UBIFS volumes. NP1100 has YAFFS2 and NP6800 disk partitions; both need
-more work. The script is being tested by building NP1501 1.4.0 and comparing it with the existing archive.
+`build-rootfs.sh` handles packages with UBIFS volumes. NP1501 1.4.0 (to compare it with the existing archive) and
+NP1380 1.7.1 (asked for by `qemu-virt`) are being built.
+`yaffs-extract.py` unpacks the YAFFS2 segments of NP1100 (tested on 3.3.73). Still to do: the NP1100 user disk and
+the NP1200 segments, which are not YAFFS2 pages but blocks with a logical number in the OOB area, and NP6800.

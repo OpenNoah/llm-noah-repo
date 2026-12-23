@@ -53,6 +53,7 @@ scripts/check-assets.sh --hash     # also compare SHA-256; reads everything
 scripts/pull-repos.sh              # update the clones, show what is not merged
 scripts/fetch-firmware.sh          # download missing firmware from the NAS (needs local.env)
 scripts/build-rootfs.sh            # upgrade.bin to root file system archive and disk image
+scripts/yaffs-extract.py           # unpack a YAFFS2 segment (NP1000, NP1100)
 ```
 
 They never write to the other workspaces. The lists behind them are the `.tsv` files in `catalogue/`.

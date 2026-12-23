@@ -53,10 +53,12 @@ file system came from the device backup, whose user disk is empty.
 
 Most of the rest is maths and English lessons, and `初中作文学习v4.1.ssl` for 语文搜学.
 
-## Still missing
+## Data the np1501 firmware lacks
 
-The data of 动漫词典 (`动漫词典.bin`) and 朗文双解 (`longman.bin`): no file in the listing has a matching
-name. They could be inside an archive or a disk image.
+- 朗文双解: `longman.bin` is in the Data partition of the NP1100 3.3.73 firmware. A copy is in
+  `assets/data/np1100-3.3.73/`, see [store.md](store.md).
+- 动漫词典 (`动漫词典.bin`): not found. No file in the listing has a matching name; it could be inside an archive
+  or a disk image.
 
 ## Also here
 
