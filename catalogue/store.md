@@ -46,7 +46,7 @@ booted to the desktop by `qemu-virt`, and so has NP6800+ 1.0.9 (from the archive
 | NP1501 | 1.4.0 | 1.4.0, twice (see below) | `np1501-1.4.0-rootfs.img`; `qemu-virt/np1501/np1501-rootfs.img` |
 | NP2150 | 1.4.55 | 1.4.55 | `qemu-virt/np2150/np2150-rootfs.img` |
 | NP6800+ | 1.0.9 | 1.0.9 | `np6800p-1.0.9-rootfs.img`, `-udisk.img`; `qemu-virt/np6800p/np6800p-1.0.9-*` |
-| NP6800 | 1.0.13 | 1.0.13 | `np6800-1.0.13-rootfs.img`, `-udisk.img`; `qemu-virt/np6800p/np6800p-rootfs.img` |
+| NP6800 | 1.0.13 | 1.0.13 | `np6800-1.0.13-rootfs.img`, `-udisk.img` |
 | NP1300 | 2.3.0 | 2.3.0 | `np1300-2.3.0-rootfs.img`, `-udisk.img` |
 | NP5000 | 1.3.55 | 1.3.55, no user disk | `np5000-1.3.55-rootfs.img` |
 | NP1100 | 3.3.74, 3.3.73 | 3.3.74, rest from 3.3.73 | `np1100-3.3.74-rootfs.img`, `-udisk.img` |
@@ -91,12 +91,12 @@ NP6800 and adds a touch screen. The app `productinfo` in each package names the 
 | Pointer in `/etc/runOpie` | USB mouse, `/dev/ttyS2` | touch panel `/dev/jz_ts`, USB mouse |
 | `/var` | symlink to `Settings/var` | a text file `link Settings/var`, a vendor mistake kept in the archive |
 
-`qemu-virt` runs NP6800+ 1.0.9 with touch, sound and user disk, and `/var` as it is. The 海淀视频 lessons do not play:
-`mplayer` needs `/dev/tcsm` and the video accelerator of the JZ4750, which `noah-virt` does not emulate.
+`qemu-virt` runs NP6800+ 1.0.9 with touch, sound and user disk, and `/var` as it is. The 海淀视频 lessons (`.avy`)
+play in its app: QEMU emulates the motion compensation unit of the JZ4750 and the TCSM. This needs the QEMU, kernel
+and initramfs of 2026-12-23 or later together. RealVideo does not play.
 
 Tag `np6800`, boot loader, updater and kernel modules are the same; the kernel in segment 2, Qt, most apps and some data
-differ. Until 2026-12-23 the archives of 1.0.13 were kept here as NP6800+ 1.0.9 by mistake; `np6800p-rootfs` in
-`qemu-virt` is 1.0.13 too. The packages of the NP6800(+) 提升版 on the vendor's site (products 133 and 136) are
+differ. Until 2026-12-23 the archives of 1.0.13 were kept here as NP6800+ 1.0.9 by mistake. The packages of the NP6800(+) 提升版 on the vendor's site (products 133 and 136) are
 `.idx`/`.mo1` files like those of the NOAHOS-V2 models, so probably not Linux; their contents were not looked at.
 
 NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 2026-12-23 in
