@@ -42,3 +42,9 @@ build, and none of the `.cpp` files compiles with Qt 6.
 | `opie`, `qt-2.3.10`: `noah-qws` | on top of the current `main`. The Opie branch builds natively on x86-64; its apps were run on the previous base only |
 | `qemu` `noah-11.0.0`: `noah-qws` | pulled (`57ee88fb83`): vendor programs with LinuxThreads threads now run in `mipsel-linux-user`, as that session tested. `mipsel-softmmu` needs a build option, see [todo.md](todo.md) |
 | `qemu` `noah-11.1.4`: `qemu-virt-nx` | merged and tested by both sessions; `2ef09c12c9` is also the head of `qt-display` in `qemu-virt`. On Linux with GCC: NP1380 1.7.1, NP1501, NP2150 and NP6800+ boot to the desktop in the Qt window (on Xvfb), with input, resizing and recorded sound working. Switch build: NP1501 boots in a simulator. Not tested: a real Switch, a real desktop session, sound devices and network use, Clang, `make check` |
+
+## Translation engines
+
+The two translation engines of `translate` (中软译星, a commercial product) are not part of `opie`. `noah-re` removed
+them from the history on 2026-12-23 at the user's request; `noah-qws` and `main` here followed the same day. Do not
+merge anything that contains commit `afd2c65e3`. `make ENGINEDIR=dir` builds `translate` with sources kept outside git.
