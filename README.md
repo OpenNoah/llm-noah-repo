@@ -33,7 +33,7 @@ This repository describes the other workspaces. Clones of their code (`repos/`) 
 | Workspace | Takes | From |
 |---|---|---|
 | `qemu-virt` | np1380 backup | `qemu-user/np1380` |
-| `qemu-virt-nx` | QEMU (cloned and patched), kernel, initramfs, disk images | `qemu-virt` |
+| `qemu-virt-nx` | QEMU (cloned, own branch), kernel, initramfs, disk images | `qemu-virt` |
 | `noah-re` | np1501 root file system, QEMU and kernel for its test VM | `qemu-virt` |
 | `noah-re` | `qemu-mipsel`, run in place | `qemu-user/qemu/build-mipsel` |
 | `noah-qws` | QEMU at a fixed commit, plus patches | `qemu-user/qemu` |

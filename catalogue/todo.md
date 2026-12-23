@@ -12,7 +12,7 @@ No remote repository was found for these. The NAS may have a backup of some (req
 | `noah-re/np1501` | 883 | all reverse engineering notes and scripts; also 2 changed and 18 untracked entries. Contains decompiled vendor code: decide before publishing |
 | `noah-qws` | 70 | also held the patches for its three clones; moving to branches, see [unified.md](unified.md) |
 | `noah-re/build/tc412` | 6 | |
-| `qemu-virt-nx` | 5 | |
+| `qemu-virt-nx` | 9 | |
 | `qemu-virt/scripts` | 3 | |
 
 Not in git at all: `qemu-virt/PLAN.md` and the `np*/NOTES.md` files, `qemu-user/vle` (sources), and the

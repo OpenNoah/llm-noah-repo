@@ -30,13 +30,12 @@ same commit as `qt-display`.
 
 ## Derived clones
 
-Patched copies of a main repository. Each can be recreated: its commits are also kept as patch
-files in the owning repository (the numbers of commits and patches were compared, not the
-contents).
+Copies of a main repository with changes on a branch, which is pulled into `repos/`, see
+[unified.md](unified.md). `noah-qws` also keeps its commits as patch files and was asked to drop them.
 
 | Checkout | Branch | Cloned from | Base | Kept as |
 |---|---|---|---|---|
-| `qemu-virt-nx/qemu` | `noah-virt-nx` | `qemu-virt/qemu` | `142ca97cf1` | `qemu-virt-nx/patches/qemu` (2) |
+| `qemu-virt-nx/qemu` | `noah-virt-nx` | `qemu-virt/qemu` | head of `qt-display` | branch only; merged into `qt-display` |
 | `noah-qws/qemu` | `noah-qws` | `qemu-user/qemu` | `005325efea` | `noah-qws/patches/qemu` (3) |
 | `noah-qws/qt-2.3.10` | `noah-qws` | `noah-re/qt-2.3.10` | `f45604c` | `noah-qws/patches/qt-2.3.10` (14) |
 | `noah-qws/opie-vendor` | `noah-qws` | `noah-re/opie` | `b6c308258` | `noah-qws/patches/opie-vendor` (46) |
