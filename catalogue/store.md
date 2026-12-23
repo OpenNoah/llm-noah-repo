@@ -22,9 +22,9 @@ are copies from `qemu-virt/np*/archives` (np6800p: also `qemu-virt/np6800p/np680
 | NP1501 | 1.4.0 in `qemu-virt/np1501` | 1.4.0 | `qemu-virt/np1501/np1501-rootfs.img` |
 | NP2150 | 1.4.55 in `qemu-virt/np2150` | 1.4.55 | `qemu-virt/np2150/np2150-rootfs.img` |
 | NP6800+ | 1.0.9 in `qemu-virt/np6800p` | see `NOTES.md` there | `qemu-virt/np6800p/np6800p-rootfs.img` |
-| NP6800 | 1.0.13: downloading | – | – |
-| NP1300, NP5000 | 2.3.0, 1.3.55 | – | – |
-| NP1000, NP1100, NP1200 | 1.4.85, 3.3.73 (3.3.74 queued), 1.2.43 | – | – |
+| NP6800 | 1.0.13 | – | – |
+| NP1300, NP5000 | 2.3.0, 1.3.55 | to be built | to be built |
+| NP1000, NP1100, NP1200 | 1.4.85, 3.3.73 and 3.3.74, 1.2.43 | – | – |
 
 ## Packages with and without user disk
 
@@ -44,6 +44,6 @@ what it lacks comes from the newest earlier package that has it. From the segmen
 NP6800 is not in the table: its segments are disk partitions and were not checked.
 
 `build-rootfs.sh` handles packages with UBIFS volumes. NP1501 1.4.0 (to compare it with the existing archive) and
-NP1380 1.7.1 (asked for by `qemu-virt`) are being built.
+NP1380 1.7.1 (asked for by `qemu-virt`) are being built; NP1500, NP1300 and NP5000 are queued.
 `yaffs-extract.py` unpacks the YAFFS2 segments of NP1100 (tested on 3.3.73). Still to do: the NP1100 user disk and
 the NP1200 segments, which are not YAFFS2 pages but blocks with a logical number in the OOB area, and NP6800.
