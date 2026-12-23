@@ -29,6 +29,12 @@ names and sizes are known. Open questions are in [../requests/nas-requests.md](.
 Firmware for models no project covers yet: NP810, NP890, NP950, NP960, NP970, NP980, NP990, NP1000,
 NP1100, NP1200, NP5000, NE350.
 
+### NP2300: kept, but out of scope for now
+
+NP2300 (not NP2300+) runs Linux, but on an ARM processor for which there is no data sheet. Its firmware is worth
+keeping (1.2.9 in `assets/firmware/np2300/`, from the [vendor's site](vendor-site.md); a backup and programs in
+`NP2300/` on the NAS), but it is not unpacked or emulated.
+
 ### Models without Linux: ignored
 
 NP2300+, NP7000, NP7000+ and NP8000 run NOAHOS-V2, the vendor's own system, so the Linux, Opie and
