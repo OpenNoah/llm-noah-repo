@@ -8,19 +8,23 @@ Most of it is the vendor's copyrighted material and must not go into a public re
 
 ## By device
 
+Firmware packages are in `noah-repo/assets/firmware/<model>/`, archives in `noah-repo/assets/rootfs/<model>/`, see
+[store.md](store.md).
+
 | Device | Firmware package | Disk image for the real-hardware machine | Root file system for noah-virt | Archives by partition |
 |---|---|---|---|---|
-| NP1501 | 1.4.0: `qemu-virt/np1501/upgrade_np1501_SM_1.4.0.bin` | `qemu/np1501/nand_base.raw` (NAND), `mmc_base.qcow2` (SD card) | `qemu-virt/np1501/np1501-rootfs.qcow2` | `qemu-virt/np1501/archives/` |
-| NP1380 | only on the NAS | 1.7.1: `qemu/np1380/nand_upgrade-full-1.7.1_calibrated.qcow2` | `qemu-virt/np1380/np1380-rootfs.qcow2` (1.6.0) | `qemu-virt/np1380/archives/` (1.6.0) |
-| NP2150 | 1.4.55: `qemu-virt/np2150/upgrade-1.4.55.bin` | only on the NAS | `qemu-virt/np2150/np2150-rootfs.qcow2` | `qemu-virt/np2150/archives/` |
-| NP6800(+) | 1.0.9: `qemu-virt/np6800p/upgrade-1.0.9.bin` | 1.0.9 and 1.0.13: `qemu-virt/np6800p/upgrade-*.qcow2` | `qemu-virt/np6800p/np6800p-rootfs.qcow2` | `qemu-virt/np6800p/archives/` |
+| NP1501 | 1.4.0 | `qemu/np1501/nand_base.raw` (NAND), `mmc_base.qcow2` (SD card) | `qemu-virt/np1501/np1501-rootfs.qcow2` | yes |
+| NP1380 | 1.7.1 | 1.7.1: `qemu/np1380/nand_upgrade-full-1.7.1_calibrated.qcow2` | `qemu-virt/np1380/np1380-rootfs.qcow2` (1.6.0) | yes (1.6.0) |
+| NP2150 | 1.4.55 | only on the NAS | `qemu-virt/np2150/np2150-rootfs.qcow2` | yes |
+| NP6800(+) | 1.0.9, 1.0.13 | 1.0.9 and 1.0.13: `qemu-virt/np6800p/upgrade-*.qcow2` | `qemu-virt/np6800p/np6800p-rootfs.qcow2` | yes |
 | NP1300 | 1.1.58: `noah-re/np1501/vendor-arch/NP1300-sys-1.1.58/upgrade.bin` | – | – | – |
 | NP1500, NP1380 1.7.1 and older models | see [store.md](store.md) | | | |
 
 NP2300+, NP7000(+) and NP8000 are left out: they do not run Linux, see [nas.md](nas.md).
 
 - `NOTES.md` in each `qemu-virt/np*` directory says how the images were made and how to make them again.
-- `qemu-virt/np6800p/upgrade-1.0.9.bin` is needed by the NoahSplit tests. Its notes say: do not delete.
+- The packages NP6800+ 1.0.9 and NP1501 1.4.0 are needed by the NoahSplit tests. `tests/parity.sh`
+  looks for them in `qemu-virt` by default; pass other paths as its argument and in `FW2`.
 - NP1380 1.6.0 comes from a device backup, `qemu-user/np1380/backup-1.6.0.tar.bz2`. Its user disk is empty.
 - `qemu/np1501/noah-np1501-*.7z` and `mmc-*.7z` are snapshots of the emulated NP1501.
 
@@ -75,7 +79,7 @@ Same SHA-256, about 23 GB in total including scratch files. The main ones:
 | File | Copies |
 |---|---|
 | np1501 root file system image (1.6 GB) | `qemu-virt/np1501`, `noah-re/vm/virt/img` |
-| np1501 root file system archives (3.2 GB) | `qemu-virt/np1501/archives`, `noah-re/np1501` |
+| np1501 root file system archives (3.2 GB) | `noah-repo/assets/rootfs/np1501`, `noah-re/np1501` |
 | np1380 NAND image (1.6 GB) | `qemu/np1380`, `qemu-virt/np1380-sim` |
 | np1501 NAND and SD card images and snapshots | `qemu/np1501`, `qemu-user/np1501`; the raw NAND image also in `qemu/np1501/staging` |
 | np1501 and np2150 images for the Switch | `qemu-virt/np*`, `qemu-virt-nx/tmp/sd` |

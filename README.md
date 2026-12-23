@@ -38,7 +38,7 @@ This repository describes the other workspaces. Clones of their code (`repos/`) 
 | `noah-re` | `qemu-mipsel`, run in place | `qemu-user/qemu/build-mipsel` |
 | `noah-qws` | QEMU at a fixed commit, plus patches | `qemu-user/qemu` |
 | `noah-qws` | Qt and Opie at fixed commits, plus patches; the host `uic` | `noah-re` |
-| `noah-qws` | np1501 root file system archive | `qemu-virt/np1501/archives` |
+| `noah-qws` | np1501 root file system archive | `noah-repo/assets/rootfs/np1501`, by a symlink in `qemu-virt/np1501/archives` |
 | `noah-port` | reconstructed sources, vendor pictures, sounds and fonts | `noah-re`, an np1501 root file system |
 
 Moving or renaming a workspace breaks more than these: the overlays in `qemu-virt/run` and

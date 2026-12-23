@@ -4,14 +4,16 @@
 
 | Directory | Contents |
 |---|---|
-| `assets/firmware/<model>/` | `upgrade.bin` packages from the NAS: `scripts/fetch-firmware.sh`, list in [nas-firmware.tsv](nas-firmware.tsv) |
+| `assets/firmware/<model>/` | `upgrade.bin` packages from the NAS: `scripts/fetch-firmware.sh`, list in [nas-firmware.tsv](nas-firmware.tsv); np1501, np2150 and np6800p came from `qemu-virt` |
 | `assets/rootfs/<model>/` | root file system archives. Unpack with sudo, for owners and device nodes |
 | `assets/data/<model>-<version>/` | single files from a firmware that a project needs, see below |
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 
 `<model>-fullrootfs.tar.xz` is the complete tree with the other partitions at their mount points; the other
 archives are one partition each. Files named with a version come from `scripts/build-rootfs.sh`, those without
-are copies from `qemu-virt/np*/archives` (np6800p: also `qemu-virt/np6800p/np6800p-rootfs.tar.xz`).
+came from `qemu-virt`, which has deleted its own since. **These are the only local copies**, and projects use them under
+these names: do not delete or rename them without asking. `qemu-virt/np1380/archives` and `np1501/archives` have
+symlinks to the `fullrootfs` archives here, the defaults of `mkroot.sh` and `add-vlo.sh` in `noah-qws`.
 
 ## Data of 朗文双解 (`longman.bin`)
 
@@ -40,9 +42,9 @@ Images without a path are in `assets/images/<model>/`. Each finished build passe
 |---|---|---|---|
 | NP1380 | 1.7.1 full | 1.7.1; 1.6.0 without user disk | `np1380-1.7.1-rootfs.img`, `-udisk.img`; 1.6.0 in `qemu-virt/np1380` |
 | NP1500 | 1.4.0 | 1.4.0 | `np1500-1.4.0-rootfs.img`, `-udisk.img` |
-| NP1501 | 1.4.0 in `qemu-virt/np1501` | 1.4.0, twice (see below) | `np1501-1.4.0-rootfs.img`; `qemu-virt/np1501/np1501-rootfs.img` |
-| NP2150 | 1.4.55 in `qemu-virt/np2150` | 1.4.55 | `qemu-virt/np2150/np2150-rootfs.img` |
-| NP6800+ | 1.0.9 in `qemu-virt/np6800p` | see `NOTES.md` there | `qemu-virt/np6800p/np6800p-rootfs.img` |
+| NP1501 | 1.4.0 | 1.4.0, twice (see below) | `np1501-1.4.0-rootfs.img`; `qemu-virt/np1501/np1501-rootfs.img` |
+| NP2150 | 1.4.55 | 1.4.55 | `qemu-virt/np2150/np2150-rootfs.img` |
+| NP6800+ | 1.0.9 | 1.0.9, see `qemu-virt/np6800p/NOTES.md` | `qemu-virt/np6800p/np6800p-rootfs.img` |
 | NP6800 | 1.0.13 | – | – |
 | NP1300 | 2.3.0 | 2.3.0 | `np1300-2.3.0-rootfs.img`, `-udisk.img` |
 | NP5000 | 1.3.55 | 1.3.55, no user disk | `np5000-1.3.55-rootfs.img` |
@@ -74,8 +76,8 @@ of NP1100 and the NP1200 volumes are blocks in mixed order, `nand-blocks.py` sor
 volume has a flipped bit in its block number, so that package was read from a real device's NAND; all its file
 systems pass `e2fsck`. NP6800 is still to do.
 
-NoahSplit used to reject two good packages with "Checksum mismatch". Fixed in `repos/NoahSplit` (`main`, two commits
-ahead of `qemu-virt`, which will fetch them); `split-package.py` takes both as well:
+NoahSplit used to reject two good packages with "Checksum mismatch". Fixed on 2026-12-23, also in
+`qemu-virt`; `split-package.py` takes both as well:
 
 - NP1200 1.2.42: NP1200's checksums of `yaffs` segments do not cover the OOB areas, those of NP1000 and NP1100 do.
   No header field tells them apart, and NP1200 even has the tag `np1100`. The rule is compiled into the updater
