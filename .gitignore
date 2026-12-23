@@ -5,3 +5,8 @@
 
 # The clones (scripts/pull-repos.sh)
 /repos/
+
+# Local store of vendor files (catalogue/store.md)
+/assets/
+
+/local.env

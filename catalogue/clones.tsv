@@ -1,4 +1,4 @@
-# clone (in repos/)	into branch	remote	source (under the home directory)	branch	role
+# clone (in repos/)	into branch	remote	source (under the home directory, or a URL)	branch	role
 qemu	noah-11.1.4	qemu-virt	qemu-virt/qemu	qt-display	main
 qemu	noah-11.1.4	qemu-virt-nx	qemu-virt-nx/qemu	noah-virt-nx	merge
 qemu	noah-11.0.0	qemu-hw	qemu/OpenNoah-qemu	nx-v11.0.0	main
@@ -22,3 +22,5 @@ tc412	main	noah-re	noah-re/build/tc412	main	main
 noah-qws	main	noah-qws	noah-qws	main	main
 noah-port	main	noah-port	noah-port	main	main
 toolchain	main	mipsel-gcc	mipsel-gcc/toolchain	master	main
+OpenNoah.github.io	main	origin	https://github.com/OpenNoah/OpenNoah.github.io.git	main	main
+OpenNoah.github.io.wiki	master	origin	https://github.com/OpenNoah/OpenNoah.github.io.wiki.git	master	main

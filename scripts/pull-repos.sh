@@ -22,11 +22,12 @@ rc=0
 while IFS=$'\t' read -r name into remote src branch role; do
     case $name in ''|'#'*) continue ;; esac
     [ $# -eq 0 ] || [[ " $* " == *" $name "* ]] || continue
+    case $src in https://*) ;; *) src=$base/$src ;; esac
     d=$root/repos/$name ref=refs/remotes/$remote/$branch
     [ -e "$d" ] || git init -q -b "$into" "$d"
     git -C "$d" remote get-url "$remote" >/dev/null 2>&1 ||
-        git -C "$d" remote add "$remote" "$base/$src"
-    if ! nice git -C "$d" fetch -q --no-tags "$base/$src" "+refs/heads/$branch:$ref"; then
+        git -C "$d" remote add "$remote" "$src"
+    if ! nice git -C "$d" fetch -q --no-tags "$src" "+refs/heads/$branch:$ref"; then
         echo "$name: cannot fetch $remote/$branch"; rc=1; continue
     fi
     if [ "$role" = main ]; then
