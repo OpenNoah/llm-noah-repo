@@ -22,7 +22,12 @@ NP1501 1.4.0 and NP1380 1.7.1 have the program `longman`, but not its data. Comp
 | `assets/data/np2150-1.4.55/longman.bin` | 25506 | **yes, use this one**: index, sort table and all entry lengths. `longman_mp3_index.bin` beside it is identical to the one of np1501 |
 | `assets/data/np1100-3.3.73/longman.bin` | 63854 | no: the header fits, the entries and the sort table do not. Another edition, for older programs |
 
-Neither has been tried with the program yet. NP1500 and older NP1380 and NP1501 packages are being searched.
+NP1500 1.4.0 lacks it too. Neither file has been tried with the program yet. Older packages are being searched.
+
+## Lab courseware
+
+`assets/data/np1380-1.7.1/理化实验室/` is the lab directory of the NP1380 user disk, with the packages np1501 lacks
+(optics above all, see [nas.md](nas.md)).
 
 ## State on 2026-12-23
 
