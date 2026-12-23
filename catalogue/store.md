@@ -6,12 +6,23 @@
 |---|---|
 | `assets/firmware/<model>/` | `upgrade.bin` packages from the NAS: `scripts/fetch-firmware.sh`, list in [nas-firmware.tsv](nas-firmware.tsv) |
 | `assets/rootfs/<model>/` | root file system archives. Unpack with sudo, for owners and device nodes |
-| `assets/data/<model>-<version>/` | single files from a firmware that a project needs. `np1100-3.3.73/longman.bin` (with `longman_index.bin`, `longman_hy.bin`): the data of 朗文双解 (`longman`), which np1501 lacks. Its title is 《朗文双解活用词典》 and the header and index fit the format in `lmec.c` (63854 entries), but the entries do not start with a length as described there, and the sort table has only 26284 numbers. So it may be an older version of the format. Not tried with the app |
+| `assets/data/<model>-<version>/` | single files from a firmware that a project needs, see below |
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 
 `<model>-fullrootfs.tar.xz` is the complete tree with the other partitions at their mount points; the other
 archives are one partition each. Files named with a version come from `scripts/build-rootfs.sh`, those without
 are copies from `qemu-virt/np*/archives` (np6800p: also `qemu-virt/np6800p/np6800p-rootfs.tar.xz`).
+
+## Data of 朗文双解 (`longman.bin`)
+
+NP1501 1.4.0 and NP1380 1.7.1 have the program `longman`, but not its data. Compared with the format in `lmec.c`:
+
+| File | Entries | Fits |
+|---|---|---|
+| `assets/data/np2150-1.4.55/longman.bin` | 25506 | **yes, use this one**: index, sort table and all entry lengths. `longman_mp3_index.bin` beside it is identical to the one of np1501 |
+| `assets/data/np1100-3.3.73/longman.bin` | 63854 | no: the header fits, the entries and the sort table do not. Another edition, for older programs |
+
+Neither has been tried with the program yet. NP1500 and older NP1380 and NP1501 packages are being searched.
 
 ## State on 2026-12-23
 

@@ -55,8 +55,8 @@ Most of the rest is maths and English lessons, and `初中作文学习v4.1.ssl` 
 
 ## Data the np1501 firmware lacks
 
-- 朗文双解: `longman.bin` is in the Data partition of the NP1100 3.3.73 firmware, possibly in an older
-  format than the np1501 library reads. A copy is in `assets/data/np1100-3.3.73/`, see [store.md](store.md).
+- 朗文双解: `longman.bin` is in the Data partition of NP2150 1.4.55, in the format np1501 reads, and in another
+  format in NP1100 3.3.73. See [store.md](store.md).
 - 动漫词典 (`动漫词典.bin`): not found. No file in the listing has a matching name; it could be inside an archive
   or a disk image.
 
