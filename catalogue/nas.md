@@ -63,7 +63,7 @@ Most of the rest is maths and English lessons, and `初中作文学习v4.1.ssl` 
 
 - 朗文双解: `longman.bin` is in the Data partition of NP2150 1.4.55, in the format np1501 reads, and in another
   format in NP1100 3.3.73. See [store.md](store.md).
-- 动漫词典 (`动漫词典.bin`): not found. No file in the listing has a matching name; it could be inside an archive
+- 动漫词典 (`动漫词典.bin`): not on the NAS, but on the [vendor's site](vendor-site.md). Nothing in the NAS listing has a matching name; it could be inside an archive
   or a disk image.
 
 ## Also here

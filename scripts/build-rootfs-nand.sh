@@ -26,7 +26,7 @@ for i in 1 2; do
     [ -n "$pkg" ] || continue
     echo "== unpack $(basename "$pkg")"
     mkdir "$work/$i"
-    python3 -I "$root/scripts/split-nand-package.py" "$pkg" "$work/$i"
+    python3 -I "$root/scripts/split-package.py" "$pkg" "$work/$i"
 done
 
 mount_ro() { sudo mount -o "loop,ro,nodev,nosuid,noexec$2" "$1" "$work/mnt"; }

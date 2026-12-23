@@ -1,7 +1,7 @@
 # Assets
 
 Firmware, disk images, archives and toolchains, none of them in git. As of 2026-12-23.
-[assets.tsv](assets.tsv) has size and SHA-256 of the 59 most important files; check them with
+[assets.tsv](assets.tsv) has size and SHA-256 of the 102 most important files; check them with
 `scripts/check-assets.sh`. For the archive on the NAS see [nas.md](nas.md).
 
 Most of it is the vendor's copyrighted material and must not go into a public repository.
@@ -15,7 +15,7 @@ Most of it is the vendor's copyrighted material and must not go into a public re
 | NP2150 | 1.4.55: `qemu-virt/np2150/upgrade-1.4.55.bin` | only on the NAS | `qemu-virt/np2150/np2150-rootfs.qcow2` | `qemu-virt/np2150/archives/` |
 | NP6800(+) | 1.0.9: `qemu-virt/np6800p/upgrade-1.0.9.bin` | 1.0.9 and 1.0.13: `qemu-virt/np6800p/upgrade-*.qcow2` | `qemu-virt/np6800p/np6800p-rootfs.qcow2` | `qemu-virt/np6800p/archives/` |
 | NP1300 | 1.1.58: `noah-re/np1501/vendor-arch/NP1300-sys-1.1.58/upgrade.bin` | – | – | – |
-| NP1500 | 1.4.0: `noah-repo/assets/firmware/np1500/` | – | – | – |
+| NP1500, NP1380 1.7.1 and older models | see [store.md](store.md) | | | |
 
 NP2300+, NP7000(+) and NP8000 are left out: they do not run Linux, see [nas.md](nas.md).
 

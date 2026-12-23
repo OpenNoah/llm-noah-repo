@@ -1,6 +1,6 @@
 #!/bin/bash
 # Unpack an upgrade.bin with UBIFS volumes (NP1300 2.x, NP1380, NP1500, NP1501,
-# NP2150) and pack the device's complete file tree again as
+# NP2150, NP5000) and pack the device's complete file tree again as
 #   assets/rootfs/<model>/<model>-<version>-fullrootfs.tar.xz
 #   assets/rootfs/<model>/<model>-<version>-udisk.tar.xz   user disk, raw FAT32 image
 #   assets/images/<model>/<model>-<version>-rootfs.img     raw ext4 disk, sparse
@@ -28,14 +28,13 @@ tree=$work/tree
 mkdir "$work/seg" "$work/fat" "$tree"
 
 echo "== unpack $pkg"
-"$tools/mkpkg" --extract "$pkg" "$work/seg/pkg.cfg" >"$work/extract.log" 2>&1 ||
-    { tail -20 "$work/extract.log"; exit 1; }
-grep -E "^(file|dev|fstype)=" "$work/seg/pkg.cfg" | paste - - -
-tag=$(sed -n 's/^tag=//p' "$work/seg/pkg.cfg")
+python3 -I "$root/scripts/split-package.py" "$pkg" "$work/seg" | tee "$work/segments"
+tag=$(sed -n 's/^tag //p' "$work/segments")
 # UBI volume number -> segment file
 declare -A vol
-while read -r n f; do vol[$n]=$f; done < <(awk -F= '
-    $1=="file"{f=$2} $1=="dev"{d=$2} $1=="fstype"&&$2=="ubifs"{sub(".*ubi0_","",d); print d, f}' "$work/seg/pkg.cfg")
+while read -r n f; do vol[$n]=$f; done < <(sed -nE \
+    's#^segment ([0-9]+): .*/dev/ubi0_([0-9]+), ubifs,.*#\2 \1#p' "$work/segments" |
+    while read -r n s; do printf '%s segment%02d.bin\n' "$n" "$s"; done)
 echo "tag $tag, volumes: $(for n in "${!vol[@]}"; do echo -n "$n=${vol[$n]} "; done)"
 [ -n "${vol[0]:-}" ] || { echo "no UBIFS root volume"; exit 1; }
 

@@ -38,16 +38,17 @@ Images without a path are in `assets/images/<model>/`. Each finished build passe
 
 | Model | Firmware | Archives | Raw image |
 |---|---|---|---|
-| NP1380 | 1.7.1 full | 1.6.0, no user disk | `qemu-virt/np1380/np1380-rootfs.img` (1.6.0) |
-| NP1500 | 1.4.0 | to be built | to be built |
-| NP1501 | 1.4.0 in `qemu-virt/np1501` | 1.4.0 | `qemu-virt/np1501/np1501-rootfs.img` |
+| NP1380 | 1.7.1 full | 1.7.1; 1.6.0 without user disk | `np1380-1.7.1-rootfs.img`, `-udisk.img`; 1.6.0 in `qemu-virt/np1380` |
+| NP1500 | 1.4.0 | 1.4.0 | `np1500-1.4.0-rootfs.img`, `-udisk.img` |
+| NP1501 | 1.4.0 in `qemu-virt/np1501` | 1.4.0, twice (see below) | `np1501-1.4.0-rootfs.img`; `qemu-virt/np1501/np1501-rootfs.img` |
 | NP2150 | 1.4.55 in `qemu-virt/np2150` | 1.4.55 | `qemu-virt/np2150/np2150-rootfs.img` |
 | NP6800+ | 1.0.9 in `qemu-virt/np6800p` | see `NOTES.md` there | `qemu-virt/np6800p/np6800p-rootfs.img` |
 | NP6800 | 1.0.13 | – | – |
-| NP1300, NP5000 | 2.3.0, 1.3.55 | to be built | to be built |
+| NP1300 | 2.3.0 | 2.3.0 | `np1300-2.3.0-rootfs.img`, `-udisk.img` |
+| NP5000 | 1.3.55 | being built, no user disk | being built |
 | NP1100 | 3.3.74, 3.3.73 | 3.3.74, rest from 3.3.73 | `np1100-3.3.74-rootfs.img`, `-udisk.img` |
 | NP1000 | 1.4.85, 1.3.50 | 1.4.85, Settings (empty) from 1.3.50 | `np1000-1.4.85-rootfs.img`, `-udisk.img` |
-| NP1200 | 1.2.43, 1.2.42 | being built: 1.2.43, rest from 1.2.42 | being built |
+| NP1200 | 1.2.43, 1.2.42 | 1.2.43, rest from 1.2.42 | `np1200-1.2.43-rootfs.img`, `-udisk.img` |
 
 ## Packages with and without user disk
 
@@ -66,12 +67,14 @@ what it lacks comes from the newest earlier package that has it. From the segmen
 
 NP6800 is not in the table: its segments are disk partitions and were not checked.
 
-`build-rootfs.sh` handles packages with UBIFS volumes. NP1501 1.4.0 (to compare it with the existing archive) and
-NP1380 1.7.1 (asked for by `qemu-virt`) are being built; NP1500, NP1300 and NP5000 are queued.
+`build-rootfs.sh` handles packages with UBIFS volumes. As a test it built NP1501 1.4.0 again: names, sizes, owners,
+modes and times of all 27970 entries are the same as in the older archive, except the times of the 5 device nodes.
 `build-rootfs-nand.sh` does the same for NP1000, NP1100 (YAFFS2, `yaffs-extract.py`) and NP1200 (ext2). The user disk
 of NP1100 and the NP1200 volumes are blocks in mixed order, `nand-blocks.py` sorts them. One page of the NP1200 Data
 volume has a flipped bit in its block number, so that package was read from a real device's NAND; all its file
 systems pass `e2fsck`. NP6800 is still to do.
 
-NoahSplit rejects NP1200 1.2.42 with "Checksum mismatch": the checksums of its segments marked `yaffs` do not cover
-the OOB areas. The package is fine (its MD5 is the vendor's); `split-nand-package.py` accepts both kinds.
+NoahSplit rejects two good packages with "Checksum mismatch"; `split-package.py` takes both:
+
+- NP1200 1.2.42 (its MD5 is the vendor's): the checksums of the segments marked `yaffs` do not cover the OOB areas.
+- NP5000 1.3.55: `tagUbifsLebSize` has no `np5000` and takes 252 KiB; it is 504 KiB, as the superblocks say.

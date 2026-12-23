@@ -31,7 +31,7 @@ Some reconstructed apps have no data to run on. Search everywhere, also inside a
 
 | App | File on the device | Search for |
 |---|---|---|
-| 动漫词典 `cartondic` | `mnt/UsrDisk/辞典/其他辞典/动漫词典/动漫词典.bin` | `动漫词典*`, `*动漫*` |
+| 动漫词典 `cartondic`: **found** on the vendor's site | `mnt/UsrDisk/辞典/其他辞典/动漫词典/动漫词典.bin` | no longer needed |
 | 多国语 `multinational` | dictionaries other than 汉日 | files in `辞典/其他辞典/多国语` |
 | 图书搜学 `HandBookcase` | book packs | `*.ssl` |
 

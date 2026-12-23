@@ -34,7 +34,7 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 
 ## Smaller things
 
-- NoahSplit (`qemu-virt`) could accept the checksums of NP1200 1.2.42, see [store.md](store.md).
+- NoahSplit (`qemu-virt`) rejects NP1200 1.2.42 and NP5000 1.3.55, see [store.md](store.md).
 - QEMU 11.0.0 with only `--target-list=mipsel-softmmu` does not compile here: `ui/qt-guest-frame.cpp` does not find
   `qapi/util.h`. It was so before the merge. `--extra-cxxflags="-iquote <source>/include"` helps; the fix belongs to
   the `qemu` workspace.
@@ -48,4 +48,4 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 ## Ideas from the NAS
 
 - Give `noah-qws` the optics courseware from the np1380 user disk.
-- Images of NP1500 and of the complete NP1380 1.7.1 are in progress, see [store.md](store.md).
+- Write a build step for NP6800 1.0.13 (disk partitions). Boot the new images, see [store.md](store.md).
