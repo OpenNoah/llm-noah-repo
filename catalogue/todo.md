@@ -43,7 +43,7 @@ documents and scripts listed under "Files outside any repository" in [repos.md](
 - Several remotes point elsewhere than where the branch is published, see [repos.md](repos.md).
 - 9 overlays in `noah-re/vm/virt/img` cannot be used: their base images
   (`np1501-rootfs-audito1223.img`, `np1501-rootfs-auditv1223.img`) are gone.
-- About 23 GB of exact duplicates and 40 GB or more of scratch files and test images, see
+- Exact duplicates and 40 GB or more of scratch files and test images, see
   [assets.md](assets.md).
 
 ## Ideas from the NAS

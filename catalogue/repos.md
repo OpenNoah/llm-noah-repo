@@ -9,7 +9,7 @@ These are where work happens. Everything else is a clone of one of them or a ref
 
 | Checkout | Branch | What it is | Published at |
 |---|---|---|---|
-| `noah-repo/repos/qemu` | `noah-11.0.0` | QEMU 11.0 with JZ47xx hardware and `noah_np*` machines; Qt display, first Switch build. The checkout in `qemu` was deleted, nobody works on it now | `llm-qemu`, `nx-v11.0.0` |
+| `noah-repo/repos/qemu` | `noah-11.0.0` | QEMU 11.0 with JZ47xx hardware and `noah_np*` machines; Qt display, first Switch build. The checkout in `qemu` (now `qemu-nx`) was deleted, nobody works on it now | `llm-qemu`, `nx-v11.0.0` |
 | `qemu-user/qemu` | `user-mode` | QEMU 11.0 user mode for vendor programs: path redirection, Qt/Embedded server, sound | `llm-qemu` |
 | `qemu-virt/qemu` | `qt-display` (contains `noah-virt-11.1.4`) | QEMU 11.1.4 with the `noah-virt` machine and Qt display | `llm-qemu` |
 | `qemu-virt/linux` | `llm` | Linux 7.3 with the noah-virt configuration and vendor compatibility | `llm-linux-virt` |
@@ -82,7 +82,7 @@ or `git status` misleads:
 
 ## Files outside any repository
 
-- `qemu` (deprecated): `README.md`, `doc/`, `switch-notes/` (debugging log and scripts of the first Switch build), `vnc-control/`, `rdp/`, and the scripts in `np1501/` and
+- `qemu-nx` (deprecated): `README.md`, `doc/`, `switch-notes/` (debugging log and scripts of the first Switch build), `vnc-control/`, `rdp/`, and the scripts in `np1501/` and
   `np1501-qt-scale-jump/`
 - `qemu-user`: `doc/`, `scripts/`, and `vle/` (Qt 6 rewrite of VLE, with sources and analysis)
 - `qemu-virt`: `PLAN.md`, and the `NOTES.md` and `RESEARCH.md` files in the `np*` directories
