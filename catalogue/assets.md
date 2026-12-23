@@ -1,7 +1,7 @@
 # Assets
 
 Firmware, disk images, archives and toolchains, none of them in git. As of 2026-12-23.
-[assets.tsv](assets.tsv) has size and SHA-256 of the 102 most important files; check them with
+[assets.tsv](assets.tsv) has size and SHA-256 of the 93 most important files; check them with
 `scripts/check-assets.sh`. For the archive on the NAS see [nas.md](nas.md).
 
 Most of it is the vendor's copyrighted material and must not go into a public repository.
@@ -27,8 +27,8 @@ NP2300+, NP7000(+) and NP8000 are left out: they do not run Linux, see [nas.md](
 - NP1380 1.6.0 comes from a device backup, `qemu-user/np1380/backup-1.6.0.tar.bz2`. Its user disk is empty.
 - `qemu-user/np1501/noah-np1501-*.7z` and `mmc-*.7z` are snapshots of the emulated NP1501.
 
-The images for the real-hardware machine in `qemu-user/np1501` and `qemu-virt/np1380-sim` are the only copies on this
-machine since those in `qemu` were deleted on 2026-12-23. They need QEMU 11.0 (`noah-11.0.0` in `repos/qemu`).
+The disk images for the real-hardware machine are **not needed** (decided on 2026-12-23): the user has copies elsewhere,
+and `noah-virt` replaces them. They are no longer checked by `check-assets.sh` and may be deleted.
 
 ## Extracted root file systems
 
