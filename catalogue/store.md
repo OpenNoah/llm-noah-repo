@@ -10,8 +10,8 @@
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 | `assets/toolchain/ingenic/` | 22 files of the backup of Ingenic's FTP server: toolchain sources and binaries, Linux 2.6.24.3 with patches, Qt/Embedded 2.3.5, Qtopia 1.6.1. `noah-re` builds `tc412` from them |
 
-The other projects get outside files from here and do not link to the NAS (decided on 2026-12-24): its address must not
-appear in anything that is published.
+The other projects get outside files from here and do not link to the NAS (decided on 2026-12-24): its address should
+stay out of what is published, though a link that slipped through is no emergency.
 
 `<model>-fullrootfs.tar.xz` is the complete tree with the other partitions at their mount points; the other
 archives are one partition each. Files named with a version come from `scripts/build-rootfs.sh`, those without
