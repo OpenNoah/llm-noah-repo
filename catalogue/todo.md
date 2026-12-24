@@ -7,8 +7,8 @@ As of 2026-12-24. Nothing here has been changed in the workspaces; each point ne
 All clones in `repos/` are on GitHub, with the same branch names, since 2026-12-24. Newer commits: the user pushes from
 `repos/`, see [unified.md](unified.md); `scripts/repo-status.sh` shows what is missing.
 
-- `repos/np1501-re` has to be reset to `noah-re/np1501`, which rewrote its last commits on 2026-12-23 (notes 48
-  shortened at the user's request), and then force-pushed by the user.
+- `repos/np1501-re` and `repos/tc412` have a rewritten history since 2026-12-24 and wait for a force-push by the user.
+  Do not merge older clones of them: that brings the old history back.
 - `qemu-user/opie`, branch `llm` (one commit, Opie with the 2019 build patches): no longer on GitHub. Only there and as
   the remote branch `qemu-user/llm` in `repos/opie`.
 - Not in git at all: `qemu-virt/PLAN.md` and the `np*/NOTES.md` files, `qemu-user/vle` (sources), and the
