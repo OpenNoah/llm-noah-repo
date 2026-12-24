@@ -1,7 +1,7 @@
 # clone (in repos/)	into branch	remote	source (under the home directory, or a URL)	branch	role
 qemu	noah-11.1.4	qemu-virt	qemu-virt/qemu	qt-display	main
 qemu	noah-11.1.4	qemu-virt-nx	qemu-virt-nx/qemu	noah-virt-nx	merge
-qemu	noah-11.0.0	qemu-hw	https://github.com/OpenNoah/llm-qemu.git	nx-v11.0.0	main
+qemu	noah-11.0.0	origin	https://github.com/OpenNoah/llm-qemu.git	noah-11.0.0	main
 qemu	noah-11.0.0	qemu-user	qemu-user/qemu	user-mode	merge
 qemu	noah-11.0.0	noah-qws	noah-qws/qemu	noah-qws	merge
 opie	main	noah-re	noah-re/opie-vendor	noah-libs-work	main

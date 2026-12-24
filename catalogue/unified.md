@@ -2,7 +2,8 @@
 
 `repos/` has one clone of every repository the Noah sessions work on. The list is
 [clones.tsv](clones.tsv); `scripts/pull-repos.sh` updates the clones and shows what is not merged yet.
-The clones are not in git, and other sessions only fetch from them.
+The clones are not in git, and other sessions only fetch from them. The user publishes them: `origin` in each is its
+GitHub repository, and the branches have the same names there.
 
 The sessions work in their own local clones (decided on 2026-12-23; one shared clone would save about 3 GB for
 QEMU, but tie them together). Each builds from the head of its own branch, not from a pinned commit; `qemu-virt-nx`

@@ -1,46 +1,28 @@
 # Open points
 
-As of 2026-12-23. Nothing here has been changed in the workspaces; each point needs the owner's decision.
+As of 2026-12-24. Nothing here has been changed in the workspaces; each point needs the owner's decision.
 
-## Work that exists only on this machine
+## Not published
 
-No remote repository was found for these. The NAS may have a backup of some (request 4 in
-[../requests/nas-requests.md](../requests/nas-requests.md)).
+All clones in `repos/` are on GitHub, with the same branch names, since 2026-12-24. Newer commits: the user pushes from
+`repos/`, see [unified.md](unified.md); `scripts/repo-status.sh` shows what is missing.
 
-| Checkout | Commits | Notes |
-|---|---|---|
-| `noah-re/np1501` | 883 | all reverse engineering notes and scripts; also 2 changed and 18 untracked entries. Contains decompiled vendor code: decide before publishing |
-| `noah-qws` | 83 | its branches of QEMU, Qt and Opie are also only here and in `repos/`, no longer kept as patches |
-| `noah-re/build/tc412` | 6 | |
-| `qemu-virt-nx` | 9 | |
-| `qemu-virt/scripts` | 3 | |
-
-Not in git at all: `qemu-virt/PLAN.md` and the `np*/NOTES.md` files, `qemu-user/vle` (sources), and the
-documents and scripts listed under "Files outside any repository" in [repos.md](repos.md).
-
-## Commits not pushed
-
-| Checkout | Commits | To |
-|---|---|---|
-| `noah-re/opie-vendor` | 195 | `llm-opie`, `noah-libs-work` |
-| `noah-port` | 22 | `llm-noah-port` |
-| `qemu-virt/qemu` | 13 | `llm-qemu`, `qt-display` |
-| `noah-re/qt-2.3.10` | 6 | `llm-qt-2.3.10-re` |
-| `qemu-virt/kernel` | 6 | `llm-kernel-virt` |
-| `qemu-virt/linux` | 1 | `llm-linux-virt`, `llm` |
-| `noah-repo/repos/NoahSplit` | 5 | `llm-NoahSplit`; the only copy of these commits |
+- `repos/np1501-re` has to be reset to `noah-re/np1501`, which rewrote its last commits on 2026-12-23 (notes 48
+  shortened at the user's request), and then force-pushed by the user.
+- `qemu-user/opie`, branch `llm` (one commit, Opie with the 2019 build patches): no longer on GitHub. Only there and as
+  the remote branch `qemu-user/llm` in `repos/opie`.
+- Not in git at all: `qemu-virt/PLAN.md` and the `np*/NOTES.md` files, `qemu-user/vle` (sources), and the
+  documents and scripts listed under "Files outside any repository" in [repos.md](repos.md).
 
 ## Not committed
 
-- `noah-re/opie-vendor`: 119 changed files and 74 untracked entries; work is going on there. The clones in `repos/` do not have them.
+- `noah-re/opie-vendor`: over 100 changed files; work is going on there. The clones in `repos/` do not have them.
 
 ## Smaller things
 
 - QEMU 11.0.0 with only `--target-list=mipsel-softmmu` does not compile here: `ui/qt-guest-frame.cpp` does not find
   `qapi/util.h`. It was so before the merge. `--extra-cxxflags="-iquote <source>/include"` helps; nobody works on that
   version now.
-- `repos/OpenNoah.github.io.wiki` is ahead of GitHub: `f0186f9` and `03455d2` of `qemu-virt` (NP2150 key matrix) are only there, to be
-  pushed by the user. The clones in the workspaces are older and have nothing of their own.
 - Several remotes point elsewhere than where the branch is published, see [repos.md](repos.md).
 - 9 overlays in `noah-re/vm/virt/img` cannot be used: their base images
   (`np1501-rootfs-audito1223.img`, `np1501-rootfs-auditv1223.img`) are gone.
