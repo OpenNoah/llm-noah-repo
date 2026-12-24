@@ -55,3 +55,8 @@ without it on the same day: do not merge its old commit `1639c90` either. `make 
 
 `np1501-re` and `tc412` were rewritten and force-pushed on 2026-12-24. Clone older copies again, or reset them; do not
 merge them, that brings the old history back.
+
+## Vendor's fixed values
+
+The master password and the serial number key of the vendor's programs are in the source of `opie` as constants. They are
+well known, and the user agreed to publish them (2026-12-24).
