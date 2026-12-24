@@ -1,7 +1,7 @@
 # Assets
 
 Firmware, disk images, archives and toolchains, none of them in git. As of 2026-12-23.
-[assets.tsv](assets.tsv) has size and SHA-256 of the 90 most important files; check them with
+[assets.tsv](assets.tsv) has size and SHA-256 of the 102 most important files; check them with
 `scripts/check-assets.sh`. For the archive on the NAS see [nas.md](nas.md).
 
 Most of it is the vendor's copyrighted material and must not go into a public repository.
