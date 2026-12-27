@@ -12,7 +12,8 @@ and `noah-qws` do so since 2026-12-23. **`noah-qws` sets up its trees from the c
 here.
 
 The Windows machine works on `noah-qws` too: it pushes its commits here as branches `windows-apps` in `noah-qws`, `opie` and
-`qt-2.3.10`; the `noah-qws` session merges them and they come back with the next pull. First done on 2026-12-27.
+`qt-2.3.10`; the `noah-qws` session merges them and they come back with the next pull. The branches are
+deleted here once they are merged (last on 2026-12-27); the next push makes them again.
 
 `NoahSplit` is the exception: `repos/NoahSplit` is the only checkout of the Zig version, so changes are made and
 committed there. Its remote is GitHub (`llm-NoahSplit`).
