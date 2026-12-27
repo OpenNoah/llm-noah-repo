@@ -60,3 +60,5 @@ merge them, that brings the old history back.
 
 The master password and the serial number key of the vendor's programs are in the source of `opie` as constants. They are
 well known, and the user agreed to publish them (2026-12-24).
+The same goes for the key tables of the lesson videos and the study books (`libvideodecryptkey`, `libnoahbookdecode`):
+they are in the vendor's firmware, which is public (decided on 2026-12-27).
