@@ -9,7 +9,7 @@
 | `assets/data/<model>-<version>/` | single files from a firmware that a project needs, see below |
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 | `assets/toolchain/ingenic/` | 22 files of the backup of Ingenic's FTP server: toolchain sources and binaries, Linux 2.6.24.3 with patches, Qt/Embedded 2.3.5, Qtopia 1.6.1. `noah-re` builds `tc412` from them |
-| `assets/sources/konqueror/` | the public KDE sources that `noah-apps/konqueror` in `opie` is laid over (its README has the origins): kdenox r643500, kdelibs 3.5.1, kjs 3.5.8. Unpack them and pass the directories as `KDENOX`, `KDELIBS` and `KJS`. The kjs archive was packed here from `noah-re`'s export, so its checksum is ours |
+| `assets/sources/konqueror/` | the public KDE sources that `noah-apps/konqueror` in `opie` is laid over (its README has the origins): kdenox r643500, kdelibs 3.5.1, kjs 3.5.8. kdenox is also a git clone, `repos/kdenox`, tag `r643500`. Unpack them and pass the directories as `KDENOX`, `KDELIBS` and `KJS`. The kjs archive was packed here from `noah-re`'s export, so its checksum is ours |
 | `assets/sources/busybox/` | the public BusyBox 1.10.3 that `noah-apps/busybox` in `opie` is laid over: pass the archive as `BUSYBOX` |
 | `assets/sources/fuser-mmc/`, `ubi-utils/`, `mplayer/` | the same for these three in `noah-apps/`: PSmisc 22.6 (`PSMISC`), mtd-utils 1.2.0 (`MTDUTILS`), MPlayer 1.0rc2 (`MPLAYER`) |
 

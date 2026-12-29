@@ -4,11 +4,13 @@ As of 2026-12-24. Nothing here has been changed in the workspaces; each point ne
 
 ## Not published
 
-All clones in `repos/` are on GitHub, with the same branch names, since 2026-12-24. Newer commits: the user pushes from
+All clones in `repos/` except `kdenox` are on GitHub, with the same branch names, since 2026-12-24. Newer commits: the user pushes from
 `repos/`, see [unified.md](unified.md); `scripts/repo-status.sh` shows what is missing.
 
 - `qemu-user/opie`, branch `llm` (one commit, Opie with the 2019 build patches): no longer on GitHub. Only there and as
   the remote branch `qemu-user/llm` in `repos/opie`.
+- `kdenox` (since 2026-12-29): the only public source found is KDE's old Subversion server. Whether to publish our copy is
+  the user's decision.
 - Not in git at all: `qemu-virt/PLAN.md` and the `np*/NOTES.md` files, `qemu-user/vle` (sources), and the
   documents and scripts listed under "Files outside any repository" in [repos.md](repos.md).
 

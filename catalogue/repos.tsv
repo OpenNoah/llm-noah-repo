@@ -36,3 +36,4 @@ noah-qws/opie-vendor	noah-qws	https://github.com/OpenNoah/llm-opie.git	noah-qws
 noah-port	main	https://github.com/OpenNoah/llm-noah-port.git	main
 noah-repo/repos/bootrom	main	https://github.com/OpenNoah/llm-bootrom.git	main
 mipsel-gcc/toolchain	master	https://github.com/OpenNoah/llm-toolchain.git	main
+noah-re/kdenox	main	-	-

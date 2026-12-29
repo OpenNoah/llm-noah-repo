@@ -23,6 +23,7 @@ These are where work happens. "Published at" names the repository that the clone
 | `noah-re/opie-vendor` | `noah-libs-work` | reconstructed Opie, Noah libraries and apps; a worktree of `noah-re/opie` | `llm-opie` |
 | `noah-re/qt-2.3.10` | `llm` | reconstructed vendor Qt/Embedded 2.3.10 | `llm-qt-2.3.10` |
 | `noah-re/build/tc412` | `main` | rebuild of the vendor toolchain (GCC 4.1.2, glibc 2.3.6) | `llm-tc412` |
+| `noah-re/kdenox` | `main`, tag `r643500` | Konqueror/Embedded, unchanged export of KDE's Subversion revision 643500: the base of `noah-apps/konqueror` in `opie` | not published |
 | `noah-qws` | `main` (contains `windows`) | native Qt/Embedded 2 desktop; `scripts/setup.sh` clones the three trees below from `noah-repo/repos` | `llm-noah-qws` |
 | `noah-port` | `main` | Qt 6 ports; deprecated in favour of `noah-qws`. A repository of its own: a rewrite, not a branch of `opie` | `llm-noah-port` |
 | `mipsel-gcc/toolchain` | `master` | GCC build scripts | `llm-toolchain` |
