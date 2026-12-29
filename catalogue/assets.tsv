@@ -105,3 +105,6 @@ d91c8874eb2595a297f4e0f19249ca05fe6f4e22c5801d4e923eb0c01746f664	18748	toolchain
 f3d820ccea69865af98ded4ef9533bc66e1707155678a769d83c81e851a3072f	705832	source	noah-repo/assets/sources/konqueror/kdenox-r643500.tar.gz
 2a59c1470f9914493e2b9ff88a9f4118392c0223de5ae47c273d5648131b2978	198074	source	noah-repo/assets/sources/konqueror/kjs-3.5.8.tar.gz
 f300b72531c2674f932b91fe4c6a34d65c6616381372269db761777c79dec222	1860680	source	noah-repo/assets/sources/busybox/busybox-1.10.3.tar.bz2
+a13c81897c94b3d6e705fc9da07c610492e28cf7abd5ff8e992f0ec95a269d62	283532	source	noah-repo/assets/sources/fuser-mmc/psmisc_22.6.orig.tar.gz
+05c6ee9dd87d4a323c37b69009769f2912fe67e8f9a5c9f98b169b8b2bd9dbc4	277011	source	noah-repo/assets/sources/ubi-utils/mtd-utils-1.2.0.tar.bz2
+3875b7cc85e8e7df81c02a638db6b4a970d1e66a86dad6ebf29a1d19f38f5953	9338201	source	noah-repo/assets/sources/mplayer/MPlayer-1.0rc2.tar.bz2
