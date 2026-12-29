@@ -12,6 +12,7 @@
 | `assets/sources/konqueror/` | the public KDE sources that `noah-apps/konqueror` in `opie` is laid over (its README has the origins): kdenox r643500, kdelibs 3.5.1, kjs 3.5.8. kdenox is also a git clone, `repos/kdenox`, tag `r643500`. Unpack them and pass the directories as `KDENOX`, `KDELIBS` and `KJS`. The kjs archive was packed here from `noah-re`'s export, so its checksum is ours |
 | `assets/sources/busybox/` | the public BusyBox 1.10.3 that `noah-apps/busybox` in `opie` is laid over: pass the archive as `BUSYBOX` |
 | `assets/sources/fuser-mmc/`, `ubi-utils/`, `mplayer/` | the same for these three in `noah-apps/`: PSmisc 22.6 (`PSMISC`), mtd-utils 1.2.0 (`MTDUTILS`), MPlayer 1.0rc2 (`MPLAYER`) |
+| `assets/unidentified/PokeBox/Konqueror.7z` | from `misc/PokeBox/` on the NAS (dated 2026-04-30 there), fetched on 2026-12-29 for `noah-re`, which studies what the code in it is. Perhaps private or vendor source: do not publish the contents, do not run anything from it |
 
 The other projects get outside files from here and do not link to the NAS (decided on 2026-12-24): its address should
 stay out of what is published, though a link that slipped through is no emergency.
