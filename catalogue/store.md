@@ -9,6 +9,7 @@
 | `assets/data/<model>-<version>/` | single files from a firmware that a project needs, see below |
 | `assets/images/<model>/` | raw disk images: ext4, label `noahroot`, for the `noah-virt` machine |
 | `assets/toolchain/ingenic/` | 22 files of the backup of Ingenic's FTP server: toolchain sources and binaries, Linux 2.6.24.3 with patches, Qt/Embedded 2.3.5, Qtopia 1.6.1. `noah-re` builds `tc412` from them |
+| `assets/sources/konqueror/` | the public KDE sources that `noah-apps/konqueror` in `opie` is laid over (its README has the origins): kdenox r643500, kdelibs 3.5.1, kjs 3.5.8. Unpack them and pass the directories as `KDENOX`, `KDELIBS` and `KJS`. The kjs archive was packed here from `noah-re`'s export, so its checksum is ours |
 
 The other projects get outside files from here and do not link to the NAS (decided on 2026-12-24): its address should
 stay out of what is published, though a link that slipped through is no emergency.

@@ -101,3 +101,6 @@ d91c8874eb2595a297f4e0f19249ca05fe6f4e22c5801d4e923eb0c01746f664	18748	toolchain
 23cb075eedc11f7260478b54a7dcc121c48f72b13f1e2fb5aad68710d9335ef7	46967596	toolchain	noah-repo/assets/toolchain/ingenic/root-jz-20100304.tar.bz2
 793c91af700b601a535c9e4428e43c546a10560841f79bdae5b1852e201136e9	64191	toolchain	noah-repo/assets/toolchain/ingenic/tmake-1.13.tar.gz
 96356dfb12f7095404d35db1a3e18431c31a1fbeaa11fa4d47d10f3364898aba	59770	toolchain	noah-repo/assets/toolchain/ingenic/tslib-jz.tar.gz
+1798452314d36987898faa7de24cbebd6fed06487d45bbfac7146d87815ee981	15459894	source	noah-repo/assets/sources/konqueror/kdelibs-3.5.1.tar.bz2
+f3d820ccea69865af98ded4ef9533bc66e1707155678a769d83c81e851a3072f	705832	source	noah-repo/assets/sources/konqueror/kdenox-r643500.tar.gz
+2a59c1470f9914493e2b9ff88a9f4118392c0223de5ae47c273d5648131b2978	198074	source	noah-repo/assets/sources/konqueror/kjs-3.5.8.tar.gz
